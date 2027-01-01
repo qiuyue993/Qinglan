@@ -1,16 +1,18 @@
-# 青岚 Qinglan 2.1
+# 青岚 Qinglan · 引擎与 3D 网页工作台
 
-**一个独立实现的 C++17 UCI 国际象棋引擎。**
+**独立实现的 C++17 UCI 国际象棋引擎，以及带离线教练的「青岚棋局」3D 国际象棋网站。**
 
-Qinglan 的棋盘表示、着法生成、UCI、置换表、NNUE 加载/推理和 Syzygy 封装都是自己写的；搜索核心按 **Stockfish 13 的设计**重写（SF13 式历史表、分阶段 MovePicker、RFP/NMP verification/ProbCut/IIR、奇异延伸、SF13 式 LMR、单一 root/aspiration/MultiPV 循环和 qsearch 首层 quiet checks）。评估使用 **Stockfish 13 默认 SFNNv1 网络**（CC0，不是青岚自训的网络）。
+![青岚棋局 3D 网页工作台](qinglan-3d/tests/output/home.png)
 
-> UCI 名称：`Qinglan 2.1`　｜　协议：UCI　｜　规则：标准国际象棋（不支持 Chess960）　｜　验证平台：Windows x64（CMake + MSVC）
+## 3D 网页工作台（`qinglan-3d/`）——先看这里
 
-## 3D 网页工作台（`qinglan-3d/`）
+「青岚棋局」是本仓库的 3D 国际象棋网站：**首页 → 开始对弈 → 3D 对弈工作台**，中英双语，带离线教练复盘、历史对局、PGN 导入导出。站点默认使用内置的青岚 2.1 / 2.0 / 1.7 与 NNUE 网络，全部在本机运行，不联网。
 
-本仓库同时包含「青岚棋局」3D 国际象棋网站（**首页 → 开始对弈 → 3D 对弈工作台**，中英双语、离线教练复盘、历史与 PGN 导入导出）。站点默认使用内置的青岚 2.1 / 2.0 / 1.7 与 NNUE 网络，全部在本机运行，不联网。
+- **复盘优先**：教练报告里有关键失误、对手机会、做得不错的地方、练习建议与完整杀棋线；后续路线见 [qinglan-3d/ROADMAP.md](qinglan-3d/ROADMAP.md)。
+- **Porcelain × Forest** 明亮摄影棚式 3D 舞台；胡桃木棋盘、象牙白 / 深墨绿黑棋子，中英界面一键切换。
+- 引擎二进制、NNUE、前端依赖与验收截图都在 `qinglan-3d/` 里，clone 后 **无需 `npm install`** 即可运行。
 
-快速开始（Windows）：双击 `qinglan-3d/start-qinglan-3d.bat`；或：
+**快速开始（Windows）**：双击 `qinglan-3d/start-qinglan-3d.bat`；或：
 
 ```powershell
 cd qinglan-3d
@@ -18,9 +20,17 @@ node server.mjs
 # 打开 http://127.0.0.1:8140/
 ```
 
-需要 Node.js 18+、Python 3；离线教练还需要 `pip install python-chess`（GPL-3.0+）。站点目录已包含三版引擎二进制、NNUE 网络与前端依赖，clone 后无需 `npm install` 即可运行（前端库已内嵌在 `public/vendor/`）。完整说明、许可与验收记录见 [qinglan-3d/README.md](qinglan-3d/README.md)，后续路线见 [qinglan-3d/ROADMAP.md](qinglan-3d/ROADMAP.md)。
+需要 Node.js 18+、Python 3；离线教练还需要 `pip install python-chess`（GPL-3.0+）。前端库已内嵌在 `qinglan-3d/public/vendor/`。完整说明、许可与验收记录见 [qinglan-3d/README.md](qinglan-3d/README.md)。
 
 **许可**：`qinglan-3d/` 目录（含离线教练）整体按 **GPL-3.0-or-later** 分发，见 [qinglan-3d/LICENSE](qinglan-3d/LICENSE)；仓库根目录的引擎源码、测试数据与发布包仍按 MIT 许可分发，详见 [LICENSE](LICENSE) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
+## 引擎 Qinglan 2.1
+
+**一个独立实现的 C++17 UCI 国际象棋引擎。**
+
+Qinglan 的棋盘表示、着法生成、UCI、置换表、NNUE 加载/推理和 Syzygy 封装都是自己写的；搜索核心按 **Stockfish 13 的设计**重写（SF13 式历史表、分阶段 MovePicker、RFP/NMP verification/ProbCut/IIR、奇异延伸、SF13 式 LMR、单一 root/aspiration/MultiPV 循环和 qsearch 首层 quiet checks）。评估使用 **Stockfish 13 默认 SFNNv1 网络**（CC0，不是青岚自训的网络）。
+
+> UCI 名称：`Qinglan 2.1`　｜　协议：UCI　｜　规则：标准国际象棋（不支持 Chess960）　｜　验证平台：Windows x64（CMake + MSVC）
 
 ## 2.1 更新摘要
 
