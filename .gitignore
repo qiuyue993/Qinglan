@@ -1,0 +1,15 @@
+build/
+build-*/
+release/
+tools/vendor/
+tests/results/_*
+tests/openings/*.zip
+__pycache__/
+*.pyc
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.zip
+*.7z
+data/
