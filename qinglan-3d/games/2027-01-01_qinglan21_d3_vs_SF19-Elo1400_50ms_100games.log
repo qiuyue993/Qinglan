@@ -1,0 +1,335 @@
+Indexing opening suite...
+cutechess-cli.exe : Warning: 2 opening repetitions vs 1 games per encounter
+所在位置 行:1 字符: 777
++ ... StartNew(); & $cc -engine "name=Qinglan 2.1 d3" "cmd=$eng\qinglan_2.1 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: 2 open...s per encounter:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Started game 3 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Started game 4 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Started game 2 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Started game 1 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 2 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 1 - 0 - 0  [1.000] 1
+Started game 5 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 4 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 2 - 0 - 0  [1.000] 2
+Started game 6 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 3 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 2 - 1 - 0  [0.667] 3
+Started game 7 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 1 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 3 - 1 - 0  [0.750] 4
+Started game 8 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 5 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 4 - 1 - 0  [0.800] 5
+Started game 9 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 7 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 5 - 1 - 0  [0.833] 6
+Started game 10 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 8 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 6 - 1 - 0  [0.857] 7
+Started game 11 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 9 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 7 - 1 - 0  [0.875] 8
+Started game 12 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 10 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 8 - 1 - 0  [0.889] 9
+Started game 13 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 6 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 9 - 1 - 0  [0.900] 10
+Started game 14 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 13 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 10 - 1 - 0  [0.909] 11
+Started game 15 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 11 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 11 - 1 - 0  [0.917] 12
+Started game 16 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 12 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 12 - 1 - 0  [0.923] 13
+Started game 17 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 16 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 13 - 1 - 0  [0.929] 14
+Started game 18 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 15 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 14 - 1 - 0  [0.933] 15
+Started game 19 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 17 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 15 - 1 - 0  [0.938] 16
+Started game 20 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 19 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 16 - 1 - 0  [0.941] 17
+Started game 21 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 14 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 17 - 1 - 0  [0.944] 18
+Started game 22 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 18 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 18 - 1 - 0  [0.947] 19
+Started game 23 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 22 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 19 - 1 - 0  [0.950] 20
+Started game 24 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 21 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 20 - 1 - 0  [0.952] 21
+Started game 25 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 23 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 21 - 1 - 0  [0.955] 22
+Started game 26 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 24 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 21 - 2 - 0  [0.913] 23
+Started game 27 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 27 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 21 - 3 - 0  [0.875] 24
+Started game 28 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 25 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 22 - 3 - 0  [0.880] 25
+Started game 29 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 26 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 22 - 4 - 0  [0.846] 26
+Started game 30 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 20 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 1/2-1/2 {Draw by 3-fold repetition}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 22 - 4 - 1  [0.833] 27
+Started game 31 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 28 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 23 - 4 - 1  [0.839] 28
+Started game 32 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 30 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 24 - 4 - 1  [0.845] 29
+Started game 33 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 31 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 25 - 4 - 1  [0.850] 30
+Started game 34 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 29 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 26 - 4 - 1  [0.855] 31
+Started game 35 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 35 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 27 - 4 - 1  [0.859] 32
+Started game 36 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 33 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 28 - 4 - 1  [0.864] 33
+Started game 37 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 36 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 29 - 4 - 1  [0.868] 34
+Started game 38 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 34 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 30 - 4 - 1  [0.871] 35
+Started game 39 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 38 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 31 - 4 - 1  [0.875] 36
+Started game 40 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 37 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 31 - 5 - 1  [0.851] 37
+Started game 41 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 32 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 1/2-1/2 {Draw by fifty moves rule}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 31 - 5 - 2  [0.842] 38
+Started game 42 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 40 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 31 - 6 - 2  [0.821] 39
+Started game 43 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 43 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 32 - 6 - 2  [0.825] 40
+Started game 44 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 41 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 32 - 7 - 2  [0.805] 41
+Started game 45 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 42 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 33 - 7 - 2  [0.810] 42
+Started game 46 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 44 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 1/2-1/2 {Draw by stalemate}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 33 - 7 - 3  [0.802] 43
+Started game 47 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 45 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 34 - 7 - 3  [0.807] 44
+Started game 48 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 46 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 35 - 7 - 3  [0.811] 45
+Started game 49 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 39 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1/2-1/2 {Draw by fifty moves rule}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 35 - 7 - 4  [0.804] 46
+Started game 50 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 48 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 36 - 7 - 4  [0.809] 47
+Started game 51 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 49 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 37 - 7 - 4  [0.813] 48
+Started game 52 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 47 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 38 - 7 - 4  [0.816] 49
+Started game 53 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 51 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 39 - 7 - 4  [0.820] 50
+Started game 54 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 50 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 40 - 7 - 4  [0.824] 51
+Started game 55 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 54 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 41 - 7 - 4  [0.827] 52
+Started game 56 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 52 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 41 - 8 - 4  [0.811] 53
+Started game 57 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 53 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 42 - 8 - 4  [0.815] 54
+Started game 58 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 57 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 43 - 8 - 4  [0.818] 55
+Started game 59 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 56 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 44 - 8 - 4  [0.821] 56
+Started game 60 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 58 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 45 - 8 - 4  [0.825] 57
+Started game 61 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 55 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 46 - 8 - 4  [0.828] 58
+Started game 62 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 59 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 46 - 9 - 4  [0.814] 59
+Started game 63 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 62 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 46 - 10 - 4  [0.800] 60
+Started game 64 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 61 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 46 - 11 - 4  [0.787] 61
+Started game 65 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 63 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 47 - 11 - 4  [0.790] 62
+Started game 66 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 65 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 48 - 11 - 4  [0.794] 63
+Started game 67 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 60 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 49 - 11 - 4  [0.797] 64
+Started game 68 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 64 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 50 - 11 - 4  [0.800] 65
+Started game 69 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 66 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 51 - 11 - 4  [0.803] 66
+Started game 70 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 67 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 52 - 11 - 4  [0.806] 67
+Started game 71 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 68 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 53 - 11 - 4  [0.809] 68
+Started game 72 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 71 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 54 - 11 - 4  [0.812] 69
+Started game 73 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 69 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 55 - 11 - 4  [0.814] 70
+Started game 74 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 72 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 56 - 11 - 4  [0.817] 71
+Started game 75 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 73 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 57 - 11 - 4  [0.819] 72
+Started game 76 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 75 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 57 - 12 - 4  [0.808] 73
+Started game 77 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 70 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 58 - 12 - 4  [0.811] 74
+Started game 78 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 74 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 59 - 12 - 4  [0.813] 75
+Started game 79 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 78 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 60 - 12 - 4  [0.816] 76
+Started game 80 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 79 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 61 - 12 - 4  [0.818] 77
+Started game 81 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 77 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 62 - 12 - 4  [0.821] 78
+Started game 82 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 80 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 63 - 12 - 4  [0.823] 79
+Started game 83 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 76 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 64 - 12 - 4  [0.825] 80
+Started game 84 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 83 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 65 - 12 - 4  [0.827] 81
+Started game 85 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 82 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 66 - 12 - 4  [0.829] 82
+Started game 86 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 84 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 67 - 12 - 4  [0.831] 83
+Started game 87 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 85 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 68 - 12 - 4  [0.833] 84
+Started game 88 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 87 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 69 - 12 - 4  [0.835] 85
+Started game 89 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 86 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 70 - 12 - 4  [0.837] 86
+Started game 90 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 89 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 71 - 12 - 4  [0.839] 87
+Started game 91 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 88 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 72 - 12 - 4  [0.841] 88
+Started game 92 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 81 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 73 - 12 - 4  [0.843] 89
+Started game 93 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 91 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 74 - 12 - 4  [0.844] 90
+Started game 94 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 90 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 1/2-1/2 {Draw by insufficient mating material}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 74 - 12 - 5  [0.841] 91
+Started game 95 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 95 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 75 - 12 - 5  [0.842] 92
+Started game 96 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 92 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 1/2-1/2 {Draw by fifty moves rule}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 75 - 12 - 6  [0.839] 93
+Started game 97 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 96 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 76 - 12 - 6  [0.840] 94
+Started game 98 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 98 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 77 - 12 - 6  [0.842] 95
+Started game 99 of 100 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400)
+Finished game 97 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 77 - 13 - 6  [0.833] 96
+Started game 100 of 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3)
+Finished game 94 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 1/2-1/2 {Draw by fifty moves rule}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 77 - 13 - 7  [0.830] 97
+Finished game 99 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1-0 {White mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 78 - 13 - 7  [0.832] 98
+Finished game 93 (Qinglan 2.1 d3 vs Stockfish 19 Elo1400): 1/2-1/2 {Draw by adjudication: maximal game length}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 78 - 13 - 8  [0.828] 99
+Finished game 100 (Stockfish 19 Elo1400 vs Qinglan 2.1 d3): 0-1 {Black mates}
+Score of Qinglan 2.1 d3 vs Stockfish 19 Elo1400: 79 - 13 - 8  [0.830] 100
+...      Qinglan 2.1 d3 playing White: 40 - 8 - 2  [0.820] 50
+...      Qinglan 2.1 d3 playing Black: 39 - 5 - 6  [0.840] 50
+...      White vs Black: 45 - 47 - 8  [0.490] 100
+Elo difference: 275.5 +/- 88.0, LOS: 100.0 %, DrawRatio: 8.0 %
+SPRT: llr 0 (0.0%), lbound -inf, ubound inf
+
+Player: Qinglan 2.1 d3
+   "Draw by 3-fold repetition": 1
+   "Draw by adjudication: maximal game length": 1
+   "Draw by fifty moves rule": 4
+   "Draw by insufficient mating material": 1
+   "Draw by stalemate": 1
+   "Loss: Black mates": 8
+   "Loss: White mates": 5
+   "Win: Black mates": 39
+   "Win: White mates": 40
+Player: Stockfish 19 Elo1400
+   "Draw by 3-fold repetition": 1
+   "Draw by adjudication: maximal game length": 1
+   "Draw by fifty moves rule": 4
+   "Draw by insufficient mating material": 1
+   "Draw by stalemate": 1
+   "Loss: Black mates": 39
+   "Loss: White mates": 40
+   "Win: Black mates": 8
+   "Win: White mates": 5
+Finished match

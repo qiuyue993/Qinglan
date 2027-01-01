@@ -1,0 +1,15 @@
+
+== Home ==
+== About ==
+== Setup ==
+== English home / about / setup ==
+== Game: 1.e4 e5 2.Nf3 Nc6 3.Bc4 … ==
+  position: e4 e5 Nf3 Nc6 Bc4 Bc5 | pieces: 32
+== Layout checks ==
+  layout 1366x768: {"panelScroll":0,"horizontalOverflow":0,"stage":{"w":916,"h":617},"bodyView":"game"}
+  layout 1440x900: {"panelScroll":0,"horizontalOverflow":0,"stage":{"w":984,"h":724},"bodyView":"game"}
+  layout 1920x1080: {"panelScroll":0,"horizontalOverflow":0,"stage":{"w":1104,"h":904},"bodyView":"game"}
+== English game workspace ==
+== Review / result / history (7-move checkmate fixture) ==
+
+Tour screenshots written to tests/output/. Layout metrics saved.

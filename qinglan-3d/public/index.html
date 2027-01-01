@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f5f3ef">
+  <title data-i18n="青岚棋局 · 本地国际象棋工作台">青岚棋局 · 本地国际象棋工作台</title>
+  <script>
+    (function () {
+      try {
+        var lang = localStorage.getItem('qinglan3d_lang_v1') || localStorage.getItem('qinglan3d_coach_lang_v1');
+        if (lang === 'en') {
+          document.documentElement.lang = 'en';
+          document.documentElement.classList.add('i18n-pending');
+        }
+      } catch (err) { /* storage can be unavailable */ }
+    })();
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e5b47'/%3E%3Cpath d='M14 44h36l4-22-11 8-11-16-11 16-11-8z' fill='%23f8f5ee'/%3E%3Crect x='15' y='47' width='34' height='5' rx='2.5' fill='%23f8f5ee'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/three.module.js",
+        "three/addons/": "./vendor/three/addons/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <header id="site-header">
+    <div class="site-header-inner">
+      <a class="site-brand" id="site-brand-home" href="#/" data-route="home" aria-label="青岚棋局首页" data-i18n-aria-label="青岚棋局首页">
+        <span class="brand-emblem" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M5.5 21.5h21l2-11.5-6.2 4.2L16 6l-6.3 8.2L3.5 10z"></path><rect x="7" y="23.8" width="18" height="3.2" rx="1.6"></rect></svg>
+        </span>
+        <span class="brand-text"><strong data-i18n="青岚棋局">青岚棋局</strong><small data-i18n="QINGLAN CHESS">QINGLAN CHESS</small></span>
+      </a>
+      <nav class="site-nav" aria-label="主导航" data-i18n-aria-label="主导航">
+        <a href="#/" id="nav-home" data-route="home" data-i18n="首页">首页</a>
+        <a href="#/setup" id="nav-play" data-route="play" data-i18n="对弈">对弈</a>
+        <button type="button" class="nav-button" id="nav-history" data-i18n="历史对局">历史对局</button>
+        <a href="#/about" id="nav-about" data-route="about" data-i18n="关于">关于</a>
+      </nav>
+      <div class="site-header-right">
+        <div class="lang-switch" id="lang-switch" role="group" aria-label="界面语言" data-i18n-aria-label="界面语言">
+          <button type="button" class="lang-btn is-active" id="lang-zh" data-lang="zh" aria-pressed="true" lang="zh-CN">中文</button>
+          <button type="button" class="lang-btn" id="lang-en" data-lang="en" aria-pressed="false" lang="en">EN</button>
+        </div>
+        <div class="engine-badge is-connecting" id="engine-badge" title="由本机青岚引擎走子与评估" data-i18n-title="由本机青岚引擎走子与评估">
+          <span class="engine-badge-dot" aria-hidden="true"></span><b id="engine-badge-text" data-i18n="连接中">连接中</b>
+        </div>
+        <button type="button" class="btn btn-outline header-cta" id="site-cta" data-i18n="开始对弈">开始对弈</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="site-main">
+    <!-- ============================================================ -->
+    <!-- Home / landing                                               -->
+    <!-- ============================================================ -->
+    <section id="view-home" class="view view-home">
+      <div class="home-wrap">
+        <section class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow" data-i18n="QINGLAN CHESS · 本地国际象棋工作台">QINGLAN CHESS · 本地国际象棋工作台</div>
+            <h1><span data-i18n="下一盘好棋，">下一盘好棋，</span><br><span class="title-accent" data-i18n="也看懂每一手。">也看懂每一手。</span></h1>
+            <p class="hero-lead" data-i18n="青岚棋局把一台强力的本地引擎、一张可触摸的 3D 棋盘和一位离线双语教练放进同一个安静的工作台。没有广告，没有等待，只有棋盘与思考。">青岚棋局把一台强力的本地引擎、一张可触摸的 3D 棋盘和一位离线双语教练放进同一个安静的工作台。没有广告，没有等待，只有棋盘与思考。</p>
+            <div class="hero-actions">
+              <button type="button" class="btn btn-primary btn-lg" id="home-primary-btn" data-i18n="开始对弈">开始对弈</button>
+              <button type="button" class="btn btn-outline btn-lg" id="home-secondary-btn" data-i18n="查看历史对局">查看历史对局</button>
+            </div>
+            <ul class="hero-points" aria-label="产品特点" data-i18n-aria-label="产品特点">
+              <li><span class="point-dot" aria-hidden="true"></span><span data-i18n="本地引擎">本地引擎</span></li>
+              <li><span class="point-dot" aria-hidden="true"></span><span data-i18n="3D 棋盘">3D 棋盘</span></li>
+              <li><span class="point-dot" aria-hidden="true"></span><span data-i18n="离线双语教练">离线双语教练</span></li>
+              <li><span class="point-dot" aria-hidden="true"></span><span data-i18n="无需联网">无需联网</span></li>
+            </ul>
+          </div>
+          <div class="hero-visual">
+            <div class="hero-frame">
+              <div class="hero-frame-bar" aria-hidden="true"><span></span><span></span><span></span><em>qinglan chess · local</em></div>
+              <img src="./assets/hero-board.png" alt="青岚棋局 3D 棋盘与对弈工作台" id="hero-image" data-i18n-src="./assets/hero-board.png" data-i18n-alt="青岚棋局 3D 棋盘与对弈工作台">
+            </div>
+            <div class="hero-float hero-float-top" aria-hidden="true">
+              <span class="float-kicker" data-i18n="本地引擎">本地引擎</span>
+              <strong data-i18n="青岚 2.1">青岚 2.1</strong>
+              <small data-i18n="SFNNv1 · 已就绪">SFNNv1 · 已就绪</small>
+            </div>
+            <div class="hero-float hero-float-bottom" aria-hidden="true">
+              <span class="float-kicker" data-i18n="教练复盘">教练复盘</span>
+              <strong>6.Bb5?!</strong>
+              <small data-i18n="评估 −0.07 → −1.30">评估 −0.07 → −1.30</small>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-section home-features" aria-labelledby="features-title">
+          <div class="section-heading">
+            <div class="eyebrow">WHY QINGLAN</div>
+            <h2 id="features-title" data-i18n="为认真下棋的人而设计">为认真下棋的人而设计</h2>
+            <p data-i18n="不追求浮夸的装饰，只把对弈、复盘和专注需要的东西做到位。">不追求浮夸的装饰，只把对弈、复盘和专注需要的东西做到位。</p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2.5"></rect><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"></path></svg>
+              </span>
+              <h3 data-i18n="青岚 2.1 引擎">青岚 2.1 引擎</h3>
+              <p data-i18n="SF13 灵感的现代搜索核心，搭配 SFNNv1 评估网络，在本机完成每一步计算。">SF13 灵感的现代搜索核心，搭配 SFNNv1 评估网络，在本机完成每一步计算。</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"></path><path d="M4 10h16M10 4v16"></path><path d="M14.8 12.2c-.6-1-2-1.1-2.8-.2-1-.9-2.3-.7-2.9.3-.8 1.5.5 3 2.9 4.9 2.4-1.9 3.7-3.5 2.8-5Z"></path></svg>
+              </span>
+              <h3 data-i18n="看得见的 3D 棋盘">看得见的 3D 棋盘</h3>
+              <p data-i18n="可旋转、缩放的真实 3D 棋具；点击或拖拽走子，落子与吃子都有清晰反馈。">可旋转、缩放的真实 3D 棋具；点击或拖拽走子，落子与吃子都有清晰反馈。</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 4h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H9l-5 4V6a2 2 0 0 1 1-2Z"></path><path d="M8 9h8M8 12.5h5"></path></svg>
+              </span>
+              <h3 data-i18n="离线双语教练">离线双语教练</h3>
+              <p data-i18n="固定深度分析每个局面，用中文或 English 说明关键失误、最佳回应与完整杀棋线。">固定深度分析每个局面，用中文或 English 说明关键失误、最佳回应与完整杀棋线。</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8 7.5 9.5 4.4-1.5 7.5-4.9 7.5-9.5V6L12 3Z"></path><path d="m8.8 12 2.2 2.2 4.3-4.5"></path></svg>
+              </span>
+              <h3 data-i18n="完全本地运行">完全本地运行</h3>
+              <p data-i18n="引擎、棋盘与复盘都在你的电脑上完成；无需注册账号，也不上传对局。">引擎、棋盘与复盘都在你的电脑上完成；无需注册账号，也不上传对局。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="home-section home-steps" aria-labelledby="steps-title">
+          <div class="section-heading">
+            <div class="eyebrow">HOW IT WORKS</div>
+            <h2 id="steps-title" data-i18n="三步，进入状态">三步，进入状态</h2>
+          </div>
+          <ol class="step-grid">
+            <li class="step-card">
+              <span class="step-index">01</span>
+              <h3 data-i18n="选择对局">选择对局</h3>
+              <p data-i18n="执子、强度、引擎与每步时限，在一次清晰的设置里全部选好。">执子、强度、引擎与每步时限，在一次清晰的设置里全部选好。</p>
+            </li>
+            <li class="step-card">
+              <span class="step-index">02</span>
+              <h3 data-i18n="专注对弈">专注对弈</h3>
+              <p data-i18n="宽阔的 3D 棋盘配一条精简操作栏；悔棋、提示、翻转与复盘随手可用。">宽阔的 3D 棋盘配一条精简操作栏；悔棋、提示、翻转与复盘随手可用。</p>
+            </li>
+            <li class="step-card">
+              <span class="step-index">03</span>
+              <h3 data-i18n="赛后复盘">赛后复盘</h3>
+              <p data-i18n="一键生成教练报告：转折点、关键失误、完整杀棋线与练习建议，中英双语。">一键生成教练报告：转折点、关键失误、完整杀棋线与练习建议，中英双语。</p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="home-cta">
+          <div>
+            <div class="eyebrow">READY WHEN YOU ARE</div>
+            <h2 data-i18n="准备好，和青岚下一盘了吗？">准备好，和青岚下一盘了吗？</h2>
+            <p data-i18n="选好执子与强度，剩下的交给棋盘。">选好执子与强度，剩下的交给棋盘。</p>
+          </div>
+          <button type="button" class="btn btn-on-dark btn-lg" id="home-bottom-start-btn" data-i18n="开始对弈">开始对弈</button>
+        </section>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- Setup / new game selection                                  -->
+    <!-- ============================================================ -->
+    <section id="view-setup" class="view view-setup" hidden="">
+      <div class="page-wrap setup-wrap">
+        <header class="page-head">
+          <div class="eyebrow" data-i18n="NEW GAME · 新对局">NEW GAME · 新对局</div>
+          <h1 data-i18n="选择你的对局">选择你的对局</h1>
+          <p class="page-sub" data-i18n="按自己的节奏选好执子、对手强度和思考时间。所有计算都在本机完成。">按自己的节奏选好执子、对手强度和思考时间。所有计算都在本机完成。</p>
+        </header>
+
+        <div class="setup-notice" id="setup-notice" hidden="">
+          <div>
+            <strong data-i18n="你有一盘当前对局">你有一盘当前对局</strong>
+            <span data-i18n="开始新对局会替换它；也可以先回到当前对局继续。">开始新对局会替换它；也可以先回到当前对局继续。</span>
+          </div>
+          <button type="button" class="btn btn-outline btn-sm" id="setup-resume-btn" data-i18n="返回当前对局">返回当前对局</button>
+        </div>
+
+        <div class="setup-layout">
+          <div class="setup-form" id="setup-form">
+            <section class="setup-block">
+              <div class="setup-block-head">
+                <span class="step-no">01</span>
+                <div><h2 data-i18n="你执哪一方">你执哪一方</h2><p data-i18n="执白先手，执黑后手；青岚执另一方。">执白先手，执黑后手；青岚执另一方。</p></div>
+              </div>
+              <div class="choice-cards choice-cards-2" id="color-group" role="group" aria-label="选择执子颜色" data-i18n-aria-label="选择执子颜色">
+                <button type="button" class="choice-card" id="color-white" data-color="w" aria-pressed="true">
+                  <span class="choice-glyph" aria-hidden="true">♔</span>
+                  <span class="choice-copy"><strong data-i18n="白方">白方</strong><small data-i18n="先手 · 你走第一步">先手 · 你走第一步</small></span>
+                  <span class="choice-check" aria-hidden="true"></span>
+                </button>
+                <button type="button" class="choice-card" id="color-black" data-color="b" aria-pressed="false">
+                  <span class="choice-glyph" aria-hidden="true">♚</span>
+                  <span class="choice-copy"><strong data-i18n="黑方">黑方</strong><small data-i18n="后手 · 青岚先走第一步">后手 · 青岚先走第一步</small></span>
+                  <span class="choice-check" aria-hidden="true"></span>
+                </button>
+              </div>
+            </section>
+
+            <section class="setup-block">
+              <div class="setup-block-head">
+                <span class="step-no">02</span>
+                <div><h2 data-i18n="对手强度">对手强度</h2><p data-i18n="从轻松练习到满强度实战，随时可以换一档。">从轻松练习到满强度实战，随时可以换一档。</p></div>
+              </div>
+              <div class="choice-cards choice-cards-5" id="difficulty-group" role="group" aria-label="选择对手强度" data-i18n-aria-label="选择对手强度">
+                <button type="button" class="choice-card choice-card-compact" data-difficulty="depth2" aria-pressed="false">
+                  <strong data-i18n="新手">新手</strong><small data-i18n="深度 2">深度 2</small><span class="choice-note" data-i18n="熟悉规则">熟悉规则</span>
+                </button>
+                <button type="button" class="choice-card choice-card-compact" data-difficulty="depth3" aria-pressed="false">
+                  <strong data-i18n="进阶">进阶</strong><small data-i18n="深度 3">深度 3</small><span class="choice-note" data-i18n="轻松练习">轻松练习</span>
+                </button>
+                <button type="button" class="choice-card choice-card-compact" data-difficulty="depth4" aria-pressed="false">
+                  <strong data-i18n="高手">高手</strong><small data-i18n="深度 4">深度 4</small><span class="choice-note" data-i18n="认真思考">认真思考</span>
+                </button>
+                <button type="button" class="choice-card choice-card-compact" data-difficulty="depth5" aria-pressed="false">
+                  <strong data-i18n="大师">大师</strong><small data-i18n="深度 5">深度 5</small><span class="choice-note" data-i18n="需要实力">需要实力</span>
+                </button>
+                <button type="button" class="choice-card choice-card-compact" data-difficulty="full" aria-pressed="true">
+                  <strong data-i18n="满强度">满强度</strong><small id="difficulty-full-note" data-i18n="青岚 2.1 · 每步 1 秒">青岚 2.1 · 每步 1 秒</small><span class="choice-badge" data-i18n="推荐">推荐</span>
+                </button>
+              </div>
+            </section>
+
+            <section class="setup-block">
+              <div class="setup-block-head">
+                <span class="step-no">03</span>
+                <div><h2 data-i18n="引擎版本">引擎版本</h2><p data-i18n="三版青岚都内置在本机，可随时对比不同搜索与评估。">三版青岚都内置在本机，可随时对比不同搜索与评估。</p></div>
+              </div>
+              <div class="choice-cards choice-cards-3 engine-segmented" role="group" aria-label="选择引擎版本" data-i18n-aria-label="选择引擎版本">
+                <button type="button" class="choice-card choice-card-compact is-active" data-engine="2.1" aria-pressed="true">
+                  <strong data-i18n="青岚 2.1">青岚 2.1</strong><small data-i18n="搜索完整性更新">搜索完整性更新</small><span class="choice-note" data-i18n="SFNNv1 · 推荐">SFNNv1 · 推荐</span>
+                </button>
+                <button type="button" class="choice-card choice-card-compact" data-engine="2.0" aria-pressed="false">
+                  <strong data-i18n="青岚 2.0">青岚 2.0</strong><small data-i18n="搜索重写版">搜索重写版</small><span class="choice-note">SFNNv1</span>
+                </button>
+                <button type="button" class="choice-card choice-card-compact" data-engine="1.7" aria-pressed="false">
+                  <strong data-i18n="青岚 1.7">青岚 1.7</strong><small data-i18n="经典 HCE 版">经典 HCE 版</small><span class="choice-note" data-i18n="无需网络">无需网络</span>
+                </button>
+              </div>
+              <div class="engine-note" id="engine-note" data-i18n="搜索更完整 · SFNNv1">搜索更完整 · SFNNv1</div>
+            </section>
+
+            <section class="setup-block">
+              <div class="setup-block-head">
+                <span class="step-no">04</span>
+                <div><h2 data-i18n="每步时限">每步时限</h2><p id="time-hint" data-i18n="满强度下每步思考时间；深度档位按搜索深度走子，不使用时限。">满强度下每步思考时间；深度档位按搜索深度走子，不使用时限。</p></div>
+              </div>
+              <div class="choice-row" id="time-group" role="group" aria-label="每步时限" data-i18n-aria-label="每步时限">
+                <button type="button" class="choice-pill" data-time="300"><span data-i18n="0.3 秒">0.3 秒</span><small data-i18n="快棋">快棋</small></button>
+                <button type="button" class="choice-pill" data-time="500"><span data-i18n="0.5 秒">0.5 秒</span></button>
+                <button type="button" class="choice-pill" data-time="1000"><span data-i18n="1 秒">1 秒</span><small data-i18n="标准">标准</small></button>
+                <button type="button" class="choice-pill" data-time="1500"><span data-i18n="1.5 秒">1.5 秒</span></button>
+                <button type="button" class="choice-pill" data-time="2500"><span data-i18n="2.5 秒">2.5 秒</span><small data-i18n="长考">长考</small></button>
+                <button type="button" class="choice-pill" data-time="5000"><span data-i18n="5 秒">5 秒</span><small data-i18n="深思">深思</small></button>
+              </div>
+            </section>
+
+            <section class="setup-block setup-advanced">
+              <div class="setup-block-head">
+                <span class="step-no">05</span>
+                <div><h2 data-i18n="运行方式">运行方式</h2><p data-i18n="默认单线程更省 CPU；需要更快响应时可切换到 4 线程。">默认单线程更省 CPU；需要更快响应时可切换到 4 线程。</p></div>
+              </div>
+              <label class="switch-wrap" for="single-thread" title="勾选时青岚走子、评估与提示都只用 1 个线程；取消勾选恢复原有的 4 个线程。" data-i18n-title="勾选时青岚走子、评估与提示都只用 1 个线程；取消勾选恢复原有的 4 个线程。">
+                <input type="checkbox" id="single-thread" checked="">
+                <span class="switch-ui" aria-hidden="true"></span>
+                <span class="switch-copy"><b data-i18n="单线程">单线程</b><small data-i18n="省 CPU · 默认开启；关闭后使用 4 线程">省 CPU · 默认开启；关闭后使用 4 线程</small></span>
+              </label>
+            </section>
+          </div>
+
+          <aside class="setup-summary" aria-label="对局摘要" data-i18n-aria-label="对局摘要">
+            <div class="summary-card">
+              <div class="eyebrow">MATCH SUMMARY</div>
+              <h2 data-i18n="对局摘要">对局摘要</h2>
+              <dl class="summary-list">
+                <div><dt data-i18n="你执">你执</dt><dd id="summary-color" data-i18n="白方">白方</dd></div>
+                <div><dt data-i18n="对手">对手</dt><dd id="summary-engine" data-i18n="青岚 2.1">青岚 2.1</dd></div>
+                <div><dt data-i18n="强度">强度</dt><dd id="summary-difficulty" data-i18n="满强度">满强度</dd></div>
+                <div><dt data-i18n="每步时限">每步时限</dt><dd id="summary-time" data-i18n="1 秒">1 秒</dd></div>
+                <div><dt data-i18n="线程">线程</dt><dd id="summary-threads" data-i18n="单线程">单线程</dd></div>
+              </dl>
+              <button type="button" class="btn btn-primary btn-lg btn-block" id="start-game-btn" data-i18n="开始对局">开始对局</button>
+              <p class="summary-note" data-i18n="对局全程在本机完成，无需联网。对局中可随时悔棋、提示与复盘。">对局全程在本机完成，无需联网。对局中可随时悔棋、提示与复盘。</p>
+            </div>
+            <div class="summary-tip">
+              <strong data-i18n="小提示">小提示</strong>
+              <span data-i18n="选择执黑时，青岚会先走第一步。开始新对局会保留你的历史记录。">选择执黑时，青岚会先走第一步。开始新对局会保留你的历史记录。</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- Game workspace                                               -->
+    <!-- ============================================================ -->
+    <section id="view-game" class="view view-game" hidden="">
+      <div id="app">
+        <div class="board-column">
+          <main id="stage" aria-label="3D 棋盘区域" data-i18n-aria-label="3D 棋盘区域">
+            <canvas id="scene" tabindex="-1" aria-label="3D 国际象棋棋盘，可点击或拖拽棋子走子，拖动空白处旋转视角，滚轮缩放" data-i18n-aria-label="3D 国际象棋棋盘，可点击或拖拽棋子走子，拖动空白处旋转视角，滚轮缩放"></canvas>
+
+            <div id="loading" aria-live="polite">
+              <div class="loader-mark" aria-hidden="true">
+                <svg viewBox="0 0 32 32"><path d="M5.5 21.5h21l2-11.5-6.2 4.2L16 6l-6.3 8.2L3.5 10z"></path><rect x="7" y="23.8" width="18" height="3.2" rx="1.6"></rect></svg>
+              </div>
+              <div class="loader-title" data-i18n="正在准备对局">正在准备对局</div>
+              <div class="loader-sub" data-i18n="布置 3D 棋盘并连接本地引擎…">布置 3D 棋盘并连接本地引擎…</div>
+            </div>
+
+            <div id="webgl-error" class="scene-error" hidden="">
+              <strong data-i18n="无法启用 3D 渲染">无法启用 3D 渲染</strong>
+              <p data-i18n="需要支持 WebGL2 的桌面浏览器。请开启浏览器硬件加速，或换用最新版 Chrome / Edge 后重试。">需要支持 WebGL2 的桌面浏览器。请开启浏览器硬件加速，或换用最新版 Chrome / Edge 后重试。</p>
+            </div>
+
+            <div class="stage-top">
+              <div class="chip" id="turn-chip">
+                <span class="chip-dot" id="turn-chip-dot"></span>
+                <span id="turn-chip-text" data-i18n="你的回合">你的回合</span>
+              </div>
+              <div class="chip chip-quiet" id="view-chip" title="拖动空白处可旋转，滚轮可缩放" data-i18n="白方视角" data-i18n-title="拖动空白处可旋转，滚轮可缩放">白方视角</div>
+            </div>
+
+            <div class="hint-note" id="hint-note" hidden="">
+              <span class="hint-spark" aria-hidden="true">✦</span>
+              <span id="hint-text"></span>
+              <button type="button" id="hint-clear" aria-label="关闭提示" title="关闭提示" data-i18n-title="关闭提示" data-i18n-aria-label="关闭提示">×</button>
+            </div>
+
+            <div class="engine-offline" id="engine-offline" hidden="">
+              <div>
+                <strong data-i18n="青岚引擎尚未连接">青岚引擎尚未连接</strong>
+                <span id="engine-offline-detail" data-i18n="本机桥接可能仍在启动，稍候再试。">本机桥接可能仍在启动，稍候再试。</span>
+              </div>
+              <button type="button" id="engine-retry" class="btn btn-outline btn-sm" data-i18n="重新连接">重新连接</button>
+            </div>
+
+            <div class="result-banner" id="result-banner" hidden="" role="status">
+              <button type="button" class="banner-close" id="result-close" aria-label="收起结果" data-i18n-aria-label="收起结果">×</button>
+              <div class="result-eyebrow" id="result-eyebrow" data-i18n="对局结束">对局结束</div>
+              <div class="result-title" id="result-title" data-i18n="将死">将死</div>
+              <div class="result-reason" id="result-reason" data-i18n="你赢了">你赢了</div>
+              <div class="result-sub" id="result-sub"></div>
+              <div class="result-actions">
+                <button type="button" class="btn btn-primary" id="result-coach-btn" data-i18n="教练复盘">教练复盘</button>
+                <button type="button" class="btn btn-outline" id="result-review-btn" data-i18n="复盘本局">复盘本局</button>
+                <button type="button" class="btn btn-outline" id="result-export-btn" data-i18n="导出棋谱">导出棋谱</button>
+                <button type="button" class="btn btn-ghost" id="result-new-btn" data-i18n="再来一局">再来一局</button>
+              </div>
+            </div>
+          </main>
+
+          <div class="board-toolbar" id="board-toolbar">
+            <div class="toolbar-normal" id="toolbar-normal">
+              <button type="button" id="btn-undo" class="tool-btn" title="悔棋：退回你上一次走子之前" data-i18n-title="悔棋：退回你上一次走子之前">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.2 4.5 3.5 8.2l3.7 3.7"></path><path d="M3.8 8.2h7.1a4.6 4.6 0 0 1 0 9.2H8.5"></path></svg>
+                <span data-i18n="悔棋">悔棋</span>
+              </button>
+              <button type="button" id="btn-hint" class="tool-btn" title="请青岚为当前局面推荐一手" data-i18n-title="请青岚为当前局面推荐一手">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.8a5.7 5.7 0 0 0-3.5 10.2c.6.5 1 1.2 1.1 2h4.8c.1-.8.5-1.5 1.1-2A5.7 5.7 0 0 0 10 2.8Z"></path><path d="M8.2 17.2h3.6"></path></svg>
+                <span data-i18n="提示">提示</span>
+              </button>
+              <button type="button" id="btn-flip" class="tool-btn" title="平滑切换到对面视角" data-i18n-title="平滑切换到对面视角">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 7.2a6.4 6.4 0 0 1 11.1-1.8"></path><path d="M15.5 2.8v3.2h-3.2"></path><path d="M16 12.8A6.4 6.4 0 0 1 4.9 14.6"></path><path d="M4.5 17.2V14h3.2"></path></svg>
+                <span data-i18n="翻转视角">翻转视角</span>
+              </button>
+              <button type="button" id="btn-review" class="tool-btn" title="逐手回看当前对局" data-i18n-title="逐手回看当前对局">
+                <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2.5" y="4.3" width="15" height="11.4" rx="2.2"></rect><path d="m8.3 7.7 4 2.3-4 2.3z"></path></svg>
+                <span id="btn-review-label" data-i18n="复盘">复盘</span>
+              </button>
+            </div>
+            <div class="review-bar" id="review-bar" hidden="" role="group" aria-label="复盘控制" data-i18n-aria-label="复盘控制">
+              <button type="button" class="rev-icon" id="rev-first" title="回到开局" aria-label="回到开局" data-i18n-title="回到开局" data-i18n-aria-label="回到开局">«</button>
+              <button type="button" class="rev-icon" id="rev-prev" title="上一手" aria-label="上一手" data-i18n-title="上一手" data-i18n-aria-label="上一手">‹</button>
+              <div class="rev-readout">
+                <span class="rev-kicker" id="rev-label" data-i18n="复盘">复盘</span>
+                <span class="rev-step"><b id="rev-step">0</b> / <span id="rev-total">0</span></span>
+              </div>
+              <input type="range" id="rev-slider" min="0" max="0" value="0" step="1" aria-label="复盘点位" data-i18n-aria-label="复盘点位">
+              <button type="button" class="rev-icon" id="rev-next" title="下一手" aria-label="下一手" data-i18n-title="下一手" data-i18n-aria-label="下一手">›</button>
+              <button type="button" class="rev-icon" id="rev-last" title="回到终局" aria-label="回到终局" data-i18n-title="回到终局" data-i18n-aria-label="回到终局">»</button>
+              <button type="button" class="btn btn-outline btn-sm" id="rev-export" data-i18n="导出棋谱">导出棋谱</button>
+              <button type="button" class="btn btn-primary btn-sm rev-coach" id="rev-coach" data-i18n="教练复盘">教练复盘</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="rev-exit" data-i18n="返回对局">返回对局</button>
+            </div>
+            <div class="toolbar-primary">
+              <button type="button" class="btn btn-primary btn-sm toolbar-coach" id="btn-coach" title="生成本局的离线双语教练报告" data-i18n-title="生成本局的离线双语教练报告">
+                <span aria-hidden="true">✦</span><span data-i18n="教练复盘">教练复盘</span></button>
+            </div>
+          </div>
+        </div>
+
+        <aside id="panel" aria-label="对局信息" data-i18n-aria-label="对局信息">
+          <section class="seat-card engine-seat" aria-label="对手" data-i18n-aria-label="对手">
+            <div class="seat-avatar engine-avatar" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><path d="M6 22h20l2-11-6 4-6-8-6 8-6-4z"></path><rect x="7" y="24" width="18" height="3" rx="1.5"></rect></svg>
+            </div>
+            <div class="seat-copy">
+              <div class="seat-name"><span id="engine-seat-name" data-i18n="青岚 2.1">青岚 2.1</span> <span class="tag" data-i18n="本地引擎">本地引擎</span></div>
+              <div class="seat-meta" id="engine-seat-meta" data-i18n="执黑 · UCI 桥接">执黑 · UCI 桥接</div>
+            </div>
+            <div class="seat-captured" id="captured-by-engine" title="青岚吃掉的棋子" aria-label="青岚吃掉的棋子" data-i18n-title="青岚吃掉的棋子" data-i18n-aria-label="青岚吃掉的棋子"></div>
+          </section>
+
+          <section class="status-card" id="status-card" aria-live="polite">
+            <div class="status-orb" id="status-orb" aria-hidden="true"><span></span></div>
+            <div class="status-copy">
+              <div class="eyebrow" data-i18n="当前状态">当前状态</div>
+              <div class="status-title" id="status-title" data-i18n="等待引擎">等待引擎</div>
+              <div class="status-detail" id="status-detail" data-i18n="正在连接本机青岚引擎…">正在连接本机青岚引擎…</div>
+            </div>
+            <div class="side-badge" id="human-badge" data-i18n="你执白">你执白</div>
+          </section>
+
+          <section class="eval-card" id="eval-card" aria-label="引擎评估" data-i18n-aria-label="引擎评估">
+            <div class="eval-gauge" id="eval-gauge" title="评估条（白方视角，数值来自青岚真实搜索）" role="img" aria-label="评估条" data-i18n-title="评估条（白方视角，数值来自青岚真实搜索）" data-i18n-aria-label="评估条">
+              <div class="eval-gauge-dark"></div>
+              <div class="eval-gauge-white" id="eval-white"></div>
+              <div class="eval-gauge-mid"></div>
+            </div>
+            <div class="eval-body">
+              <div class="eval-head">
+                <span class="eyebrow"><span data-i18n="引擎评估">引擎评估</span><em data-i18n="白方视角">白方视角</em></span>
+                <span class="eval-label" id="eval-label" data-i18n="等待评估">等待评估</span>
+              </div>
+              <div class="eval-score-row">
+                <span class="eval-score" id="eval-score">—</span>
+                <span class="eval-caption" data-i18n="评估条实时更新">评估条实时更新</span>
+              </div>
+              <div class="move-stats-head">
+                <span class="move-stats-title" data-i18n="青岚走子搜索">青岚走子搜索</span>
+                <span class="move-stats-note" data-i18n="仅正式走子">仅正式走子</span>
+              </div>
+              <div class="engine-stats">
+                <div><span data-i18n="深度">深度</span><b id="stat-depth">—</b></div>
+                <div><span data-i18n="节点">节点</span><b id="stat-nodes">—</b></div>
+                <div><span>NPS</span><b id="stat-nps">—</b></div>
+              </div>
+              <div class="engine-meta" id="engine-meta" data-i18n="等待青岚走子搜索">等待青岚走子搜索</div>
+            </div>
+          </section>
+
+          <section class="moves-section" aria-label="着法记录" data-i18n-aria-label="着法记录">
+            <div class="section-head">
+              <span class="section-title" data-i18n="着法记录">着法记录</span>
+              <span class="section-note" id="move-count" data-i18n="共 0 手">共 0 手</span>
+            </div>
+            <div class="move-table-head" aria-hidden="true">
+              <span data-i18n="回合">回合</span><span data-i18n="白方">白方</span><span data-i18n="黑方">黑方</span>
+            </div>
+            <div class="move-list" id="move-list" role="list" aria-label="着法列表" data-i18n-aria-label="着法列表">
+              <div class="move-empty" id="move-empty" data-i18n="棋局从第一步开始。">棋局从第一步开始。</div>
+            </div>
+          </section>
+
+          <section class="seat-card human-seat" aria-label="你" data-i18n-aria-label="你">
+            <div class="seat-avatar human-avatar" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><circle cx="16" cy="11.5" r="4.6"></circle><path d="M7.5 27c.8-5 4.1-7.5 8.5-7.5s7.7 2.5 8.5 7.5"></path></svg>
+            </div>
+            <div class="seat-copy">
+              <div class="seat-name"><span data-i18n="你">你</span><span class="tag tag-quiet" id="human-seat-tag" data-i18n="执白">执白</span></div>
+              <div class="seat-meta" id="human-seat-meta" data-i18n="白方 · 点击或拖拽走子">白方 · 点击或拖拽走子</div>
+            </div>
+            <div class="seat-captured" id="captured-by-human" title="你吃掉的棋子" aria-label="你吃掉的棋子" data-i18n-title="你吃掉的棋子" data-i18n-aria-label="你吃掉的棋子"></div>
+          </section>
+
+          <footer class="panel-foot">
+            <span id="engine-foot-label" data-i18n="本地青岚 2.1 · UCI 桥接">本地青岚 2.1 · UCI 桥接</span>
+            <span class="foot-dot">•</span>
+            <span>WebGL2</span>
+          </footer>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============================================================ -->
+    <!-- About                                                        -->
+    <!-- ============================================================ -->
+    <section id="view-about" class="view view-about" hidden="">
+      <div class="page-wrap about-wrap">
+        <header class="page-head">
+          <div class="eyebrow" data-i18n="ABOUT · 关于">ABOUT · 关于</div>
+          <h1 data-i18n="关于青岚棋局">关于青岚棋局</h1>
+          <p class="page-sub" data-i18n="一个本地优先的 3D 国际象棋工作台：认真对弈，也认真复盘。">一个本地优先的 3D 国际象棋工作台：认真对弈，也认真复盘。</p>
+        </header>
+        <div class="about-layout">
+          <div class="about-main">
+            <section class="about-block">
+              <h2 data-i18n="为专注而做">为专注而做</h2>
+              <p data-i18n="青岚棋局没有复杂的社交、任务或广告。它把注意力留给棋盘：一张可旋转缩放的 3D 棋盘、一台在本机运行的青岚 2.1 引擎，以及一位能在赛后用中文或 English 讲清关键失误的离线教练。">青岚棋局没有复杂的社交、任务或广告。它把注意力留给棋盘：一张可旋转缩放的 3D 棋盘、一台在本机运行的青岚 2.1 引擎，以及一位能在赛后用中文或 English 讲清关键失误的离线教练。</p>
+              <p data-i18n="无论你是想轻松下一盘、认真冲击强度，还是想弄懂某一步为什么错，这里都尽量让过程安静、直接、可信。">无论你是想轻松下一盘、认真冲击强度，还是想弄懂某一步为什么错，这里都尽量让过程安静、直接、可信。</p>
+            </section>
+            <section class="about-block">
+              <h2 data-i18n="技术与实现">技术与实现</h2>
+              <div class="about-grid">
+                <div class="about-item"><h3 data-i18n="青岚 2.1 引擎">青岚 2.1 引擎</h3><p data-i18n="独立实现的 C++17 UCI 引擎，搜索设计参考 Stockfish 13，使用官方 CC0 的 SFNNv1 网络。默认运行于本机，不依赖远程服务。">独立实现的 C++17 UCI 引擎，搜索设计参考 Stockfish 13，使用官方 CC0 的 SFNNv1 网络。默认运行于本机，不依赖远程服务。</p></div>
+                <div class="about-item"><h3 data-i18n="3D 棋盘">3D 棋盘</h3><p data-i18n="Three.js WebGL2 实时渲染：胡桃木棋盘、程序化 Staunton 棋子、可旋转与缩放视角，支持点击和拖拽走子。">Three.js WebGL2 实时渲染：胡桃木棋盘、程序化 Staunton 棋子、可旋转与缩放视角，支持点击和拖拽走子。</p></div>
+                <div class="about-item"><h3 data-i18n="离线双语教练">离线双语教练</h3><p data-i18n="固定深度筛查 14 层、关键节点复核 18 层；由本地模板把引擎事实写成中文或 English 报告，不调用外部语言模型。">固定深度筛查 14 层、关键节点复核 18 层；由本地模板把引擎事实写成中文或 English 报告，不调用外部语言模型。</p></div>
+                <div class="about-item"><h3 data-i18n="本地与隐私">本地与隐私</h3><p data-i18n="对局、历史与设置保存在浏览器本地；除访问运行在 127.0.0.1 的本机服务外，不需要联网，也不上传对局。">对局、历史与设置保存在浏览器本地；除访问运行在 127.0.0.1 的本机服务外，不需要联网，也不上传对局。</p></div>
+              </div>
+            </section>
+            <section class="about-block">
+              <h2 data-i18n="许可与归属">许可与归属</h2>
+              <ul class="about-list">
+                <li data-i18n-html="about.license.1">青岚引擎本体：MIT License，源码见 <a href="https://github.com/qiuyue993/Qinglan" target="_blank" rel="noopener noreferrer">github.com/qiuyue993/Qinglan</a>。</li>
+                <li data-i18n-html="about.license.2">默认评估网络：Official Stockfish SF13 的 <code>nn-62ef826d1a6d.nnue</code>，CC0；不是自训网络。</li>
+                <li data-i18n="界面与测试依赖：Three.js（MIT）、chess.js（BSD-2-Clause）、python-chess（GPL-3.0+，仅教练模式使用，未内嵌）、playwright-core（Apache-2.0，仅测试）。">界面与测试依赖：Three.js（MIT）、chess.js（BSD-2-Clause）、python-chess（GPL-3.0+，仅教练模式使用，未内嵌）、playwright-core（Apache-2.0，仅测试）。</li>
+                <li data-i18n="更多来源与许可细节见随项目附带的第三方声明文档。">更多来源与许可细节见随项目附带的第三方声明文档。</li>
+              </ul>
+            </section>
+          </div>
+          <aside class="about-aside">
+            <div class="summary-card">
+              <div class="eyebrow">AT A GLANCE</div>
+              <h2 data-i18n="一览">一览</h2>
+              <dl class="summary-list">
+                <div><dt data-i18n="引擎">引擎</dt><dd data-i18n="青岚 2.1">青岚 2.1</dd></div>
+                <div><dt data-i18n="协议">协议</dt><dd>UCI</dd></div>
+                <div><dt data-i18n="棋盘">棋盘</dt><dd>3D · WebGL2</dd></div>
+                <div><dt data-i18n="教练">教练</dt><dd data-i18n="中文 / English">中文 / English</dd></div>
+                <div><dt data-i18n="运行">运行</dt><dd data-i18n="本机 · 离线">本机 · 离线</dd></div>
+              </dl>
+              <button type="button" class="btn btn-primary btn-block" id="about-start-btn" data-i18n="开始对弈">开始对弈</button>
+            </div>
+            <div class="summary-tip">
+              <strong data-i18n="设计语言">设计语言</strong>
+              <span data-i18n="Porcelain × Forest：暖白纸感界面、墨绿强调色，让木纹棋盘成为唯一温暖的材质焦点。">Porcelain × Forest：暖白纸感界面、墨绿强调色，让木纹棋盘成为唯一温暖的材质焦点。</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer">
+    <div class="site-footer-inner">
+      <div class="footer-brand">
+        <span class="brand-emblem small" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M5.5 21.5h21l2-11.5-6.2 4.2L16 6l-6.3 8.2L3.5 10z"></path><rect x="7" y="23.8" width="18" height="3.2" rx="1.6"></rect></svg>
+        </span>
+        <div><strong data-i18n="青岚棋局">青岚棋局</strong><span data-i18n="本地国际象棋工作台">本地国际象棋工作台</span></div>
+      </div>
+      <nav class="footer-links" aria-label="页脚导航" data-i18n-aria-label="页脚导航">
+        <a href="#/" data-route="home" data-i18n="首页">首页</a>
+        <a href="#/setup" data-route="setup" data-i18n="开始对弈">开始对弈</a>
+        <button type="button" class="nav-button" id="footer-history-btn" data-i18n="历史对局">历史对局</button>
+        <a href="#/about" data-route="about" data-i18n="关于">关于</a>
+      </nav>
+      <div class="footer-meta">
+        <span data-i18n="© 2027 青岚棋局">© 2027 青岚棋局</span>
+        <span data-i18n="青岚 2.1 · 本地运行 · 无需联网">青岚 2.1 · 本地运行 · 无需联网</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Promotion chooser -->
+  <div class="modal-layer" id="promotion-modal" hidden="">
+    <div class="modal-card promotion-card" role="dialog" aria-modal="true" aria-labelledby="promotion-title">
+      <div class="modal-eyebrow" data-i18n="兵临底线">兵临底线</div>
+      <h2 id="promotion-title" data-i18n="选择升变棋子">选择升变棋子</h2>
+      <p class="modal-desc" id="promotion-sub" data-i18n="这枚兵可以升变为：">这枚兵可以升变为：</p>
+      <div class="promotion-options">
+        <button type="button" data-promo="q" title="升变为后（快捷键 Q）" data-i18n-title="升变为后（快捷键 Q）">
+          <span class="promo-glyph" data-glyph="q">♕</span><strong data-i18n="后">后</strong><small>Queen</small>
+        </button>
+        <button type="button" data-promo="r" title="升变为车（快捷键 R）" data-i18n-title="升变为车（快捷键 R）">
+          <span class="promo-glyph" data-glyph="r">♖</span><strong data-i18n="车">车</strong><small>Rook</small>
+        </button>
+        <button type="button" data-promo="b" title="升变为象（快捷键 B）" data-i18n-title="升变为象（快捷键 B）">
+          <span class="promo-glyph" data-glyph="b">♗</span><strong data-i18n="象">象</strong><small>Bishop</small>
+        </button>
+        <button type="button" data-promo="n" title="升变为马（快捷键 N）" data-i18n-title="升变为马（快捷键 N）">
+          <span class="promo-glyph" data-glyph="n">♘</span><strong data-i18n="马">马</strong><small>Knight</small>
+        </button>
+      </div>
+      <button type="button" class="text-btn" id="promotion-cancel" data-i18n="取消这一步">取消这一步</button>
+    </div>
+  </div>
+
+  <!-- Local history and score import -->
+  <div class="modal-layer" id="history-modal" hidden="">
+    <div class="modal-card history-card" role="dialog" aria-modal="true" aria-labelledby="history-title">
+      <header class="modal-head">
+        <div>
+          <div class="modal-eyebrow" data-i18n="GAME LIBRARY · 本地存档">GAME LIBRARY · 本地存档</div>
+          <h2 id="history-title" data-i18n="历史对局">历史对局</h2>
+        </div>
+        <button type="button" class="modal-close" id="history-close" aria-label="关闭" data-i18n-aria-label="关闭">×</button>
+      </header>
+      <div class="history-list" id="history-list"></div>
+      <div class="import-pane" id="import-pane" hidden="">
+        <div class="import-head">
+          <span data-i18n="导入棋谱">导入棋谱</span>
+          <small data-i18n="支持坐标记谱、O-O / O-O-O，或标准 PGN / SAN">支持坐标记谱、O-O / O-O-O，或标准 PGN / SAN</small>
+        </div>
+        <textarea id="import-textarea" rows="5" spellcheck="false" placeholder="例如：1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O
+也支持：e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 e1g1" data-i18n-placeholder="例如：1. e4 e5 2. Nf3 Nc6 3. Bc4 Bc5 4. O-O
+也支持：e2e4 e7e5 g1f3 b8c6 f1c4 f8c5 e1g1"></textarea>
+        <div class="import-error" id="import-error" hidden=""></div>
+        <div class="import-actions">
+          <button type="button" class="btn btn-ghost" id="import-cancel" data-i18n="收起">收起</button>
+          <button type="button" class="btn btn-primary" id="import-save" data-i18n="导入并载入">导入并载入</button>
+        </div>
+      </div>
+      <footer class="history-foot">
+        <button type="button" class="btn btn-outline btn-sm" id="history-import-toggle" data-i18n="导入棋谱">导入棋谱</button>
+        <button type="button" class="text-btn text-btn-danger" id="history-clear" data-i18n="清空全部">清空全部</button>
+        <button type="button" class="btn btn-outline btn-sm history-done" id="history-close-2" data-i18n="关闭">关闭</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Export current or historical game as PGN -->
+  <div class="modal-layer" id="export-modal" hidden="">
+    <div class="modal-card export-card" role="dialog" aria-modal="true" aria-labelledby="export-title">
+      <header class="modal-head">
+        <div>
+          <div class="modal-eyebrow" data-i18n="PGN · 棋谱">PGN · 棋谱</div>
+          <h2 id="export-title" data-i18n="导出棋谱（PGN）">导出棋谱（PGN）</h2>
+        </div>
+        <button type="button" class="modal-close" id="export-close" aria-label="关闭" data-i18n-aria-label="关闭">×</button>
+      </header>
+      <div class="export-body">
+        <p class="modal-desc" data-i18n="完整棋谱已经写入下面的文本框，可直接修改头信息。复制后粘贴到聊天或棋谱软件，也可以下载为 .pgn 文件。">完整棋谱已经写入下面的文本框，可直接修改头信息。复制后粘贴到聊天或棋谱软件，也可以下载为 .pgn 文件。</p>
+        <textarea id="export-textarea" rows="14" spellcheck="false" aria-label="可复制或编辑的 PGN 棋谱" data-i18n-aria-label="可复制或编辑的 PGN 棋谱"></textarea>
+        <div class="export-status" id="export-status" role="status" aria-live="polite"></div>
+        <div class="export-actions">
+          <button type="button" class="btn btn-primary" id="export-copy" data-i18n="复制棋谱">复制棋谱</button>
+          <button type="button" class="btn btn-outline" id="export-download" data-i18n="下载 .pgn">下载 .pgn</button>
+          <button type="button" class="btn btn-ghost" id="export-close-2" data-i18n="关闭">关闭</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Offline bilingual coach report (side sheet) -->
+  <div class="modal-layer coach-layer" id="coach-modal" hidden="">
+    <div class="modal-card coach-card" role="dialog" aria-modal="true" aria-labelledby="coach-title">
+      <header class="modal-head coach-head">
+        <div>
+          <div class="modal-eyebrow" id="coach-eyebrow" data-i18n="青岚教练 · 离线分析">青岚教练 · 离线分析</div>
+          <h2 id="coach-title" data-i18n="教练复盘">教练复盘</h2>
+        </div>
+        <div class="coach-head-actions">
+          <button type="button" class="modal-close" id="coach-close" aria-label="关闭" data-i18n-aria-label="关闭">×</button>
+        </div>
+      </header>
+      <div class="coach-body" id="coach-body" aria-live="polite"></div>
+      <footer class="coach-foot">
+        <span class="coach-note" id="coach-note"></span>
+        <div class="coach-actions">
+          <button type="button" class="btn btn-outline" id="coach-download" data-i18n="下载 Markdown 报告">下载 Markdown 报告</button>
+          <button type="button" class="btn btn-primary" id="coach-close-2" data-i18n="关闭">关闭</button>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="noscript" data-i18n="青岚棋局需要启用 JavaScript 才能运行。">青岚棋局需要启用 JavaScript 才能运行。</div>
+  </noscript>
+
+  <script type="module" src="./js/app.js"></script>
+  <script>
+    // Safety net: if the module fails to load, do not keep an English-profile
+    // page hidden behind the i18n-pending class.
+    setTimeout(function () { document.documentElement.classList.remove('i18n-pending'); }, 1500);
+  </script>
+
+
+</body></html>

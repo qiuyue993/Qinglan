@@ -1,0 +1,70 @@
+
+== Open app and import the 7-move game ==
+  PASS  fresh visit starts on the redesigned home page in Chinese
+
+== Coach from review bar (Chinese, 4 threads) ==
+  PASS  review bar exposes the coach button
+  PASS  the coach panel has no independent language switch
+  PASS  coach panel opens with Chinese title
+  PASS  coach starts loading or returns cached report
+  PASS  Chinese coach follows the site language and analyses on 4 threads
+  PASS  Chinese lead describes the result
+  PASS  report lists key moments for the 7-move game
+  PASS  Chinese report identifies the two main blunders
+  PASS  Chinese report shows the forced-mate line
+  PASS  Chinese report states that it was generated offline
+  PASS  Chinese report footnote documents the 4-thread analysis and its reproducibility caveat
+  PASS  Markdown download is enabled after the report arrives
+  PASS  the first Chinese report causes exactly one coach analysis
+
+== Switch the whole site to English; the coach follows ==
+  PASS  Escape closes the coach panel
+  PASS  closing the coach panel clears modal-open
+  PASS  review mode is still active after closing the coach
+  PASS  English choice is persisted for the whole site
+  PASS  review bar follows the site language
+  PASS  reopening after switching to English shows the cached English report
+  PASS  the open coach report follows the site language and keeps the 4-thread analysis metadata
+  PASS  English lead describes the result
+  PASS  English report keeps move notation and localised severity
+  PASS  English report states the offline/no-LLM guarantee
+  PASS  English report describes fixed-depth analysis
+  PASS  English report footnote documents 4 threads and the reproducibility caveat
+  PASS  switching language reuses the cached report without another analysis
+  PASS  download filename is dated and language-tagged
+  PASS  downloaded Markdown matches the English report and its 4-thread footnote
+
+== Close, exit review, open from result banner (cached English) ==
+  PASS  Escape leaves review untouched
+  PASS  English result banner exposes the coach action
+  PASS  reopening the same game returns the cached report
+  PASS  the result-banner entry reuses the cached report
+  PASS  closing the coach returns to the result banner
+
+== 35-move game in English ==
+  PASS  English loading title is shown while analysing
+  PASS  coach panel shows an English loading state while analysing
+  PASS  loading state mentions the 4-thread analysis
+  PASS  35-move report was analysed on 4 threads
+  PASS  English report contains the stable key moments
+  PASS  English report shows a complete forced-mate line ending in checkmate
+  PASS  English report documents the 4-thread fixed-depth analysis
+  PASS  English tags are localised
+  PASS  English report renders five key-moment cards
+
+== Switch back to Chinese; the cached report follows ==
+  PASS  site language switch updates the review UI and the coach language
+  PASS  cached Chinese report appears after switching back
+  PASS  Chinese report contains the same stable key moments after switching language
+  PASS  Chinese report shows a complete forced-mate line ending in checkmate
+  PASS  both language versions show the same forced-mate line from the cached analysis
+  PASS  Chinese report footnote documents fixed-depth 4-thread settings
+  PASS  Chinese report renders five key-moment cards
+  PASS  each game was analysed once; switching languages reused the cached reports
+
+== Request audit ==
+  PASS  two games caused exactly two analyses
+  PASS  coach flow makes no external network requests
+  PASS  no console/page errors during the coach flow
+
+All coach e2e checks passed (54).

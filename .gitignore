@@ -13,3 +13,6 @@ __pycache__/
 *.zip
 *.7z
 data/
+
+# The bundled web workspace ships runnable engine binaries.
+!qinglan-3d/engines/*.exe

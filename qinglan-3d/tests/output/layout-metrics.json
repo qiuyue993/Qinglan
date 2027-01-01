@@ -1,0 +1,45 @@
+{
+  "capturedAt": "2027-01-01T11:11:09.849Z",
+  "base": "http://127.0.0.1:8140/",
+  "position": [
+    "e4",
+    "e5",
+    "Nf3",
+    "Nc6",
+    "Bc4",
+    "Bc5"
+  ],
+  "layout": [
+    {
+      "viewport": "1366x768",
+      "panelScroll": 0,
+      "horizontalOverflow": 0,
+      "stage": {
+        "w": 916,
+        "h": 617
+      },
+      "bodyView": "game"
+    },
+    {
+      "viewport": "1440x900",
+      "panelScroll": 0,
+      "horizontalOverflow": 0,
+      "stage": {
+        "w": 984,
+        "h": 724
+      },
+      "bodyView": "game"
+    },
+    {
+      "viewport": "1920x1080",
+      "panelScroll": 0,
+      "horizontalOverflow": 0,
+      "stage": {
+        "w": 1104,
+        "h": 904
+      },
+      "bodyView": "game"
+    }
+  ],
+  "errors": []
+}

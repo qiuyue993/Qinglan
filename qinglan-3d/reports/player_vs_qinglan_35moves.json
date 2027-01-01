@@ -1,0 +1,833 @@
+{
+  "ok": true,
+  "schema": 1,
+  "game": {
+    "white": "玩家",
+    "black": "青岚 2.1",
+    "human_color": "w",
+    "result": "0-1",
+    "result_for_human": "loss",
+    "terminal_type": "checkmate",
+    "termination_raw": "你的王被将死",
+    "termination": {
+      "zh": "你的王被将死",
+      "en": "Your king was checkmated"
+    },
+    "plies": 70,
+    "full_moves": 35,
+    "date": "2027.01.01",
+    "opening_line": "1.e4 c5 2.d4 cxd4 3.Qxd4 Nc6 4.Qe3 Nf6",
+    "engine_version_header": "2.1",
+    "label": "青岚 2.1（满强度）"
+  },
+  "analysis": {
+    "engine": "Qinglan 2.1",
+    "network": "nn-62ef826d1a6d.nnue",
+    "syzygy_tables": "3-4-5",
+    "threads": 4,
+    "hash_mb": 256,
+    "multipv": 2,
+    "quality": "standard",
+    "mode": "fixed-depth",
+    "screen_depth": 14,
+    "refine_depth": 18,
+    "screened_positions": 70,
+    "refined_positions": 14,
+    "refined_position_numbers": [
+      11,
+      12,
+      13,
+      14,
+      21,
+      22,
+      25,
+      26,
+      29,
+      30,
+      35,
+      36,
+      59,
+      60
+    ],
+    "elapsed_s": 27.1
+  },
+  "thresholds": {
+    "inaccuracy": 60,
+    "mistake": 150,
+    "blunder": 300
+  },
+  "metrics": {
+    "human_moves": 35,
+    "best_matches": 15,
+    "best_match_pct": 43,
+    "key_count": 5,
+    "key_error_counts": {
+      "inaccuracy": 3,
+      "mistake": 1,
+      "blunder": 1
+    },
+    "all_error_counts": {
+      "inaccuracy": 9,
+      "mistake": 1,
+      "blunder": 1
+    },
+    "turning_point": {
+      "ply": 11,
+      "move_no": 6,
+      "label": "6.Bb5?!",
+      "severity": "inaccuracy"
+    }
+  },
+  "key_moments": [
+    {
+      "ply": 11,
+      "move_no": 6,
+      "mover": "w",
+      "played_san": "Bb5",
+      "played_annot": "Bb5?!",
+      "played_uci": "f1b5",
+      "best_san": "exd5",
+      "best_uci": "e4d5",
+      "best_pv_san": [
+        "exd5",
+        "Nxd5",
+        "Qb3",
+        "a6",
+        "c4",
+        "Na5",
+        "Qa4+",
+        "Bd7",
+        "Qd1",
+        "Nf6",
+        "Nc3",
+        "Rc8"
+      ],
+      "after_best_san": "Nxe4",
+      "after_best_uci": "f6e4",
+      "after_best_is_capture": true,
+      "after_best_is_check": false,
+      "after_pv_san": [
+        "Nxe4",
+        "c4",
+        "e6",
+        "O-O",
+        "Bc5",
+        "Qe2",
+        "O-O",
+        "Nc3",
+        "Nxc3",
+        "bxc3",
+        "Bd7",
+        "cxd5"
+      ],
+      "eval_before": {
+        "cp": -12,
+        "mate": null,
+        "text": "-0.12"
+      },
+      "eval_after": {
+        "cp": -147,
+        "mate": null,
+        "text": "-1.47"
+      },
+      "loss_cp": 135,
+      "severity": "inaccuracy",
+      "phase": "opening",
+      "tags": [
+        "opening"
+      ],
+      "allowed_mate": false,
+      "missed_mate": false,
+      "before_human_cp": -12,
+      "refined": true
+    },
+    {
+      "ply": 13,
+      "move_no": 7,
+      "mover": "w",
+      "played_san": "Ne5",
+      "played_annot": "Ne5?!",
+      "played_uci": "f3e5",
+      "best_san": "O-O",
+      "best_uci": "e1g1",
+      "best_pv_san": [
+        "O-O",
+        "e6",
+        "c4",
+        "Bc5",
+        "Qe2",
+        "O-O",
+        "Nc3",
+        "Nxc3",
+        "bxc3",
+        "Bd7",
+        "Rd1",
+        "Ne7"
+      ],
+      "after_best_san": "Qd6",
+      "after_best_uci": "d8d6",
+      "after_best_is_capture": false,
+      "after_best_is_check": false,
+      "after_pv_san": [
+        "Qd6",
+        "Qf4",
+        "Qe6",
+        "Nxc6",
+        "bxc6",
+        "Ba4",
+        "Ba6",
+        "Qe3",
+        "Qd6",
+        "Nc3",
+        "Nc5",
+        "Qd4"
+      ],
+      "eval_before": {
+        "cp": -128,
+        "mate": null,
+        "text": "-1.28"
+      },
+      "eval_after": {
+        "cp": -245,
+        "mate": null,
+        "text": "-2.45"
+      },
+      "loss_cp": 117,
+      "severity": "inaccuracy",
+      "phase": "opening",
+      "tags": [
+        "opening"
+      ],
+      "allowed_mate": false,
+      "missed_mate": false,
+      "before_human_cp": -128,
+      "refined": true
+    },
+    {
+      "ply": 21,
+      "move_no": 11,
+      "mover": "w",
+      "played_san": "c4",
+      "played_annot": "c4?",
+      "played_uci": "c2c4",
+      "best_san": "Nd2",
+      "best_uci": "b1d2",
+      "best_pv_san": [
+        "Nd2",
+        "Bg7",
+        "Re1",
+        "e5",
+        "b3",
+        "Nxd3",
+        "cxd3",
+        "O-O",
+        "Bb2",
+        "f6",
+        "a4",
+        "Re8"
+      ],
+      "after_best_san": "d4",
+      "after_best_uci": "d5d4",
+      "after_best_is_capture": false,
+      "after_best_is_check": false,
+      "after_pv_san": [
+        "d4",
+        "Qf3",
+        "Nxd3",
+        "Qxd3",
+        "Bg7",
+        "Nd2",
+        "Bf5",
+        "Qg3",
+        "e5",
+        "f3",
+        "O-O",
+        "Ne4"
+      ],
+      "eval_before": {
+        "cp": -235,
+        "mate": null,
+        "text": "-2.35"
+      },
+      "eval_after": {
+        "cp": -403,
+        "mate": null,
+        "text": "-4.03"
+      },
+      "loss_cp": 168,
+      "severity": "mistake",
+      "phase": "middlegame",
+      "tags": [
+        "middlegame"
+      ],
+      "allowed_mate": false,
+      "missed_mate": false,
+      "before_human_cp": -235,
+      "refined": true
+    },
+    {
+      "ply": 29,
+      "move_no": 15,
+      "mover": "w",
+      "played_san": "Bd2",
+      "played_annot": "Bd2?!",
+      "played_uci": "c1d2",
+      "best_san": "Ba3",
+      "best_uci": "c1a3",
+      "best_pv_san": [
+        "Ba3",
+        "Qa5",
+        "Qe4",
+        "O-O",
+        "Bxe7",
+        "Bf5",
+        "Qe1",
+        "Qxe1",
+        "Rxe1",
+        "Rfb8",
+        "Nd2",
+        "d3"
+      ],
+      "after_best_san": "Qd6",
+      "after_best_uci": "b4d6",
+      "after_best_is_capture": false,
+      "after_best_is_check": false,
+      "after_pv_san": [
+        "Qd6",
+        "Bg5",
+        "Bf5",
+        "Qf3",
+        "O-O",
+        "Nd2",
+        "f6",
+        "Bh4",
+        "e5",
+        "c5",
+        "Qe6",
+        "Rfe1"
+      ],
+      "eval_before": {
+        "cp": -434,
+        "mate": null,
+        "text": "-4.34"
+      },
+      "eval_after": {
+        "cp": -575,
+        "mate": null,
+        "text": "-5.75"
+      },
+      "loss_cp": 141,
+      "severity": "inaccuracy",
+      "phase": "middlegame",
+      "tags": [
+        "middlegame"
+      ],
+      "allowed_mate": false,
+      "missed_mate": false,
+      "before_human_cp": -434,
+      "refined": true
+    },
+    {
+      "ply": 59,
+      "move_no": 30,
+      "mover": "w",
+      "played_san": "g4",
+      "played_annot": "g4??",
+      "played_uci": "g3g4",
+      "best_san": "Rxc4",
+      "best_uci": "c1c4",
+      "best_pv_san": [
+        "Rxc4",
+        "Bxc4",
+        "Rc1",
+        "Bb5",
+        "Rc5",
+        "Bxa6",
+        "Kd2",
+        "Re2+",
+        "Kc1",
+        "Bf8",
+        "Re5",
+        "Rxe5"
+      ],
+      "after_best_san": "Bf3+",
+      "after_best_uci": "d5f3",
+      "after_best_is_capture": false,
+      "after_best_is_check": true,
+      "after_pv_san": [
+        "Bf3+",
+        "Kd2",
+        "Re2+",
+        "Kd1",
+        "Rc2+",
+        "Ke1",
+        "d2+",
+        "Kf1",
+        "Rxc1+",
+        "Rxc1",
+        "dxc1=Q#"
+      ],
+      "eval_before": {
+        "cp": -1180,
+        "mate": null,
+        "text": "-11.80"
+      },
+      "eval_after": {
+        "cp": null,
+        "mate": -6,
+        "text": "-M6"
+      },
+      "loss_cp": 8220,
+      "severity": "blunder",
+      "phase": "endgame",
+      "tags": [
+        "endgame",
+        "allowed_mate"
+      ],
+      "allowed_mate": true,
+      "missed_mate": false,
+      "before_human_cp": -1180,
+      "refined": true
+    }
+  ],
+  "opponent_chances": [],
+  "highlights": {
+    "best_matches": 15,
+    "human_moves": 35,
+    "best_match_pct": 43,
+    "examples": [
+      {
+        "ply": 1,
+        "move_no": 1,
+        "label": "1.e4"
+      },
+      {
+        "ply": 9,
+        "move_no": 5,
+        "label": "5.Nf3"
+      },
+      {
+        "ply": 19,
+        "move_no": 10,
+        "label": "10.O-O"
+      }
+    ]
+  },
+  "narratives": {
+    "zh": {
+      "title": "教练复盘",
+      "eyebrow": "青岚教练 · 离线分析",
+      "lead": "你执白，共 35 回合，结果 0–1：你的王被将死。",
+      "verdict": "本局筛出 5 个关键节点：1 次严重失误、1 次错误、3 次不精确。转折点是第 6 回合的 6.Bb5?!。",
+      "overview": {
+        "title": "对局概览",
+        "items": [
+          {
+            "label": "对局结果",
+            "value": "0–1 · 你的王被将死"
+          },
+          {
+            "label": "你执",
+            "value": "白方"
+          },
+          {
+            "label": "回合",
+            "value": "35 回合 · 70 手"
+          },
+          {
+            "label": "与引擎首选一致",
+            "value": "15 / 35（43%）"
+          },
+          {
+            "label": "关键节点",
+            "value": "5 个（1 次严重失误、1 次错误、3 次不精确）"
+          },
+          {
+            "label": "开局",
+            "value": "1.e4 c5 2.d4 cxd4 3.Qxd4 Nc6 4.Qe3 Nf6"
+          }
+        ]
+      },
+      "mistakes": {
+        "title": "关键失误",
+        "intro": "按评估损失筛选，按回合顺序排列；关键节点已经加长思考复核。",
+        "items": [
+          {
+            "move_label": "第 6 回合 · 白方 6.Bb5?!",
+            "badge": "不精确",
+            "badge_kind": "inaccuracy",
+            "paragraphs": [
+              "青岚更推荐 6.exd5，而你走了 6.Bb5?!。按复核后的评估，你的局面从 -0.12 变成 -1.47，这一步损失约 135 cp（约 1.35 个兵）。",
+              "对手的最佳回应是 6...Nxe4（吃子）。"
+            ],
+            "facts": [
+              {
+                "label": "引擎首选",
+                "value": "6.exd5",
+                "code": true
+              },
+              {
+                "label": "对手最佳回应",
+                "value": "6...Nxe4（吃子）",
+                "code": false
+              },
+              {
+                "label": "引擎首选线",
+                "value": "exd5 Nxd5 Qb3 a6 c4 Na5 Qa4+ Bd7 Qd1 Nf6 Nc3 Rc8",
+                "code": true
+              }
+            ],
+            "tags": [
+              "开局"
+            ]
+          },
+          {
+            "move_label": "第 7 回合 · 白方 7.Ne5?!",
+            "badge": "不精确",
+            "badge_kind": "inaccuracy",
+            "paragraphs": [
+              "青岚更推荐 7.O-O，而你走了 7.Ne5?!。按复核后的评估，你的局面从 -1.28 变成 -2.45，这一步损失约 117 cp（约 1.17 个兵）。",
+              "对手的最佳回应是 7...Qd6。"
+            ],
+            "facts": [
+              {
+                "label": "引擎首选",
+                "value": "7.O-O",
+                "code": true
+              },
+              {
+                "label": "对手最佳回应",
+                "value": "7...Qd6",
+                "code": false
+              },
+              {
+                "label": "引擎首选线",
+                "value": "O-O e6 c4 Bc5 Qe2 O-O Nc3 Nxc3 bxc3 Bd7 Rd1 Ne7",
+                "code": true
+              }
+            ],
+            "tags": [
+              "开局"
+            ]
+          },
+          {
+            "move_label": "第 11 回合 · 白方 11.c4?",
+            "badge": "错误",
+            "badge_kind": "mistake",
+            "paragraphs": [
+              "青岚更推荐 11.Nd2，而你走了 11.c4?。按复核后的评估，你的局面从 -2.35 变成 -4.03，这一步损失约 168 cp（约 1.68 个兵）。",
+              "对手的最佳回应是 11...d4。"
+            ],
+            "facts": [
+              {
+                "label": "引擎首选",
+                "value": "11.Nd2",
+                "code": true
+              },
+              {
+                "label": "对手最佳回应",
+                "value": "11...d4",
+                "code": false
+              },
+              {
+                "label": "引擎首选线",
+                "value": "Nd2 Bg7 Re1 e5 b3 Nxd3 cxd3 O-O Bb2 f6 a4 Re8",
+                "code": true
+              }
+            ],
+            "tags": [
+              "中局"
+            ]
+          },
+          {
+            "move_label": "第 15 回合 · 白方 15.Bd2?!",
+            "badge": "不精确",
+            "badge_kind": "inaccuracy",
+            "paragraphs": [
+              "青岚更推荐 15.Ba3，而你走了 15.Bd2?!。按复核后的评估，你的局面从 -4.34 变成 -5.75，这一步损失约 141 cp（约 1.41 个兵）。",
+              "对手的最佳回应是 15...Qd6。"
+            ],
+            "facts": [
+              {
+                "label": "引擎首选",
+                "value": "15.Ba3",
+                "code": true
+              },
+              {
+                "label": "对手最佳回应",
+                "value": "15...Qd6",
+                "code": false
+              },
+              {
+                "label": "引擎首选线",
+                "value": "Ba3 Qa5 Qe4 O-O Bxe7 Bf5 Qe1 Qxe1 Rxe1 Rfb8 Nd2 d3",
+                "code": true
+              }
+            ],
+            "tags": [
+              "中局"
+            ]
+          },
+          {
+            "move_label": "第 30 回合 · 白方 30.g4??",
+            "badge": "严重失误",
+            "badge_kind": "blunder",
+            "paragraphs": [
+              "青岚更推荐 30.Rxc4，而你走了 30.g4??。你的评估从 -11.80 直接掉进对手的强制将杀（M6）。当时你已经明显劣势；这一步之后，杀棋已经不可避免。",
+              "对手的最佳回应是 30...Bf3+（将军）。"
+            ],
+            "facts": [
+              {
+                "label": "引擎首选",
+                "value": "30.Rxc4",
+                "code": true
+              },
+              {
+                "label": "对手最佳回应",
+                "value": "30...Bf3+（将军）",
+                "code": false
+              },
+              {
+                "label": "对手杀棋线",
+                "value": "Bf3+ Kd2 Re2+ Kd1 Rc2+ Ke1 d2+ Kf1 Rxc1+ Rxc1 dxc1=Q#",
+                "code": true
+              }
+            ],
+            "tags": [
+              "残局",
+              "被强制将杀"
+            ]
+          }
+        ]
+      },
+      "opponent": null,
+      "highlights": {
+        "title": "做得不错的地方",
+        "paragraphs": [
+          "你有 15 步命中了青岚首选（共 35 步，占 43%）。其中 1.e4、5.Nf3、10.O-O 是在局面尚未明显崩盘时走出的首选。"
+        ]
+      },
+      "practice": {
+        "title": "练习建议",
+        "items": [
+          "开局阶段先处理中心兵和出子，别在还没易位时让对手的战术落地；可以重下本局的 6.Bb5?!、7.Ne5?!。",
+          "每走一步前，先扫一眼对手的将军、吃子和弃子，尤其是王周围已经打开的线路。",
+          "残局节点可以配合 Syzygy 残局库核对理论结果，再回来看引擎推荐。",
+          "把上面列出的关键局面重新摆出来，先不看引擎自己走一遍，再对照引擎首选线和评估变化。"
+        ]
+      },
+      "footnote": "分析配置：Qinglan 2.1（NNUE: nn-62ef826d1a6d.nnue），完全本地运行；筛查固定深度 14、MultiPV 2；关键节点复核固定深度 18；4 线程、Hash 256 MB；残局库：完整 3-4-5。多线程固定深度下可能会有极小波动。评分均以你的视角显示：正数对你有利，负数对你不利。失误分档：不精确 60–149 cp、错误 150–299 cp、严重失误 ≥300 cp；强制将杀单独标记。本报告完全离线生成，只使用本地模板，没有联网或调用外部语言模型。",
+      "tags_label": "标签"
+    },
+    "en": {
+      "title": "Qinglan Coach Review",
+      "eyebrow": "QINGLAN COACH · OFFLINE ANALYSIS",
+      "lead": "You played White and lost after 35 full moves: your king was checkmated.",
+      "verdict": "We found 5 key moments: 1 blunder, 1 mistake and 3 inaccuracies. The turning point was 6.Bb5?! on move 6.",
+      "overview": {
+        "title": "Game overview",
+        "items": [
+          {
+            "label": "Result",
+            "value": "0–1 · Your king was checkmated"
+          },
+          {
+            "label": "Your side",
+            "value": "White"
+          },
+          {
+            "label": "Length",
+            "value": "35 full moves · 70 plies"
+          },
+          {
+            "label": "Matched engine's first choice",
+            "value": "15 of 35 (43%)"
+          },
+          {
+            "label": "Key moments",
+            "value": "5 (1 blunder, 1 mistake and 3 inaccuracies)"
+          },
+          {
+            "label": "Opening",
+            "value": "1.e4 c5 2.d4 cxd4 3.Qxd4 Nc6 4.Qe3 Nf6"
+          }
+        ]
+      },
+      "mistakes": {
+        "title": "Key mistakes",
+        "intro": "Selected by evaluation loss and listed in move order; key positions were re-checked with a longer search.",
+        "items": [
+          {
+            "move_label": "Move 6 · White 6.Bb5?!",
+            "badge": "Inaccuracy",
+            "badge_kind": "inaccuracy",
+            "paragraphs": [
+              "Qinglan preferred 6.exd5, while you played 6.Bb5?!. After re-checking, your evaluation went from -0.12 to -1.47: a loss of about 135 cp (roughly 1.35 pawns).",
+              "Your opponent's best reply is 6...Nxe4 (a capture)."
+            ],
+            "facts": [
+              {
+                "label": "Engine's first choice",
+                "value": "6.exd5",
+                "code": true
+              },
+              {
+                "label": "Opponent's best reply",
+                "value": "6...Nxe4 (a capture)",
+                "code": false
+              },
+              {
+                "label": "Engine's main line",
+                "value": "exd5 Nxd5 Qb3 a6 c4 Na5 Qa4+ Bd7 Qd1 Nf6 Nc3 Rc8",
+                "code": true
+              }
+            ],
+            "tags": [
+              "Opening"
+            ]
+          },
+          {
+            "move_label": "Move 7 · White 7.Ne5?!",
+            "badge": "Inaccuracy",
+            "badge_kind": "inaccuracy",
+            "paragraphs": [
+              "Qinglan preferred 7.O-O, while you played 7.Ne5?!. After re-checking, your evaluation went from -1.28 to -2.45: a loss of about 117 cp (roughly 1.17 pawns).",
+              "Your opponent's best reply is 7...Qd6."
+            ],
+            "facts": [
+              {
+                "label": "Engine's first choice",
+                "value": "7.O-O",
+                "code": true
+              },
+              {
+                "label": "Opponent's best reply",
+                "value": "7...Qd6",
+                "code": false
+              },
+              {
+                "label": "Engine's main line",
+                "value": "O-O e6 c4 Bc5 Qe2 O-O Nc3 Nxc3 bxc3 Bd7 Rd1 Ne7",
+                "code": true
+              }
+            ],
+            "tags": [
+              "Opening"
+            ]
+          },
+          {
+            "move_label": "Move 11 · White 11.c4?",
+            "badge": "Mistake",
+            "badge_kind": "mistake",
+            "paragraphs": [
+              "Qinglan preferred 11.Nd2, while you played 11.c4?. After re-checking, your evaluation went from -2.35 to -4.03: a loss of about 168 cp (roughly 1.68 pawns).",
+              "Your opponent's best reply is 11...d4."
+            ],
+            "facts": [
+              {
+                "label": "Engine's first choice",
+                "value": "11.Nd2",
+                "code": true
+              },
+              {
+                "label": "Opponent's best reply",
+                "value": "11...d4",
+                "code": false
+              },
+              {
+                "label": "Engine's main line",
+                "value": "Nd2 Bg7 Re1 e5 b3 Nxd3 cxd3 O-O Bb2 f6 a4 Re8",
+                "code": true
+              }
+            ],
+            "tags": [
+              "Middlegame"
+            ]
+          },
+          {
+            "move_label": "Move 15 · White 15.Bd2?!",
+            "badge": "Inaccuracy",
+            "badge_kind": "inaccuracy",
+            "paragraphs": [
+              "Qinglan preferred 15.Ba3, while you played 15.Bd2?!. After re-checking, your evaluation went from -4.34 to -5.75: a loss of about 141 cp (roughly 1.41 pawns).",
+              "Your opponent's best reply is 15...Qd6."
+            ],
+            "facts": [
+              {
+                "label": "Engine's first choice",
+                "value": "15.Ba3",
+                "code": true
+              },
+              {
+                "label": "Opponent's best reply",
+                "value": "15...Qd6",
+                "code": false
+              },
+              {
+                "label": "Engine's main line",
+                "value": "Ba3 Qa5 Qe4 O-O Bxe7 Bf5 Qe1 Qxe1 Rxe1 Rfb8 Nd2 d3",
+                "code": true
+              }
+            ],
+            "tags": [
+              "Middlegame"
+            ]
+          },
+          {
+            "move_label": "Move 30 · White 30.g4??",
+            "badge": "Blunder",
+            "badge_kind": "blunder",
+            "paragraphs": [
+              "Qinglan preferred 30.Rxc4, while you played 30.g4??. Your evaluation fell from -11.80 into a forced mate for your opponent (M6). You were already clearly worse; after this move the mate was unavoidable.",
+              "Your opponent's best reply is 30...Bf3+ (a check)."
+            ],
+            "facts": [
+              {
+                "label": "Engine's first choice",
+                "value": "30.Rxc4",
+                "code": true
+              },
+              {
+                "label": "Opponent's best reply",
+                "value": "30...Bf3+ (a check)",
+                "code": false
+              },
+              {
+                "label": "Forced-mate line",
+                "value": "Bf3+ Kd2 Re2+ Kd1 Rc2+ Ke1 d2+ Kf1 Rxc1+ Rxc1 dxc1=Q#",
+                "code": true
+              }
+            ],
+            "tags": [
+              "Endgame",
+              "Forced mate allowed"
+            ]
+          }
+        ]
+      },
+      "opponent": null,
+      "highlights": {
+        "title": "What went well",
+        "paragraphs": [
+          "You matched Qinglan's first choice on 15 of your 35 moves (43%). Among them, 1.e4, 5.Nf3 and 10.O-O were first-choice moves while the position was still playable."
+        ]
+      },
+      "practice": {
+        "title": "Practice plan",
+        "items": [
+          "In the opening, sort out the centre and development before launching play; re-play 6.Bb5?! and 7.Ne5?! from this game.",
+          "Before every move, scan for your opponent's checks, captures and sacrifices, especially on open lines near your king.",
+          "At endgame positions, check the theoretical result with the Syzygy tablebases, then compare it with the engine's recommendation.",
+          "Set up the key positions above and try them yourself before checking the engine's first choice and evaluation."
+        ]
+      },
+      "footnote": "Analysis setup: Qinglan 2.1 (NNUE: nn-62ef826d1a6d.nnue), fully local; screening at fixed depth 14 (MultiPV 2); key positions re-checked at fixed depth 18; 4 threads, Hash 256 MB; tablebases: full 3-4-5. Multi-threaded fixed-depth analysis can still show tiny variations. All evaluations are from your point of view: positive is good for you, negative is bad. Bands: inaccuracy 60–149 cp, mistake 150–299 cp, blunder ≥300 cp; forced mates are flagged separately. This report was generated fully offline from local templates; nothing was sent over the network and no external language model was used.",
+      "tags_label": "Tags"
+    }
+  },
+  "markdown": {
+    "zh": "# 教练复盘\n\n*青岚教练 · 离线分析*\n\n你执白，共 35 回合，结果 0–1：你的王被将死。\n\n本局筛出 5 个关键节点：1 次严重失误、1 次错误、3 次不精确。转折点是第 6 回合的 6.Bb5?!。\n\n## 对局概览\n- **对局结果**: 0–1 · 你的王被将死\n- **你执**: 白方\n- **回合**: 35 回合 · 70 手\n- **与引擎首选一致**: 15 / 35（43%）\n- **关键节点**: 5 个（1 次严重失误、1 次错误、3 次不精确）\n- **开局**: 1.e4 c5 2.d4 cxd4 3.Qxd4 Nc6 4.Qe3 Nf6\n\n## 关键失误\n\n按评估损失筛选，按回合顺序排列；关键节点已经加长思考复核。\n\n### 第 6 回合 · 白方 6.Bb5?! · 不精确\n\n青岚更推荐 6.exd5，而你走了 6.Bb5?!。按复核后的评估，你的局面从 -0.12 变成 -1.47，这一步损失约 135 cp（约 1.35 个兵）。\n\n对手的最佳回应是 6...Nxe4（吃子）。\n\n- **引擎首选**: `6.exd5`\n- **对手最佳回应**: 6...Nxe4（吃子）\n- **引擎首选线**: `exd5 Nxd5 Qb3 a6 c4 Na5 Qa4+ Bd7 Qd1 Nf6 Nc3 Rc8`\n- **标签**: 开局\n\n\n### 第 7 回合 · 白方 7.Ne5?! · 不精确\n\n青岚更推荐 7.O-O，而你走了 7.Ne5?!。按复核后的评估，你的局面从 -1.28 变成 -2.45，这一步损失约 117 cp（约 1.17 个兵）。\n\n对手的最佳回应是 7...Qd6。\n\n- **引擎首选**: `7.O-O`\n- **对手最佳回应**: 7...Qd6\n- **引擎首选线**: `O-O e6 c4 Bc5 Qe2 O-O Nc3 Nxc3 bxc3 Bd7 Rd1 Ne7`\n- **标签**: 开局\n\n\n### 第 11 回合 · 白方 11.c4? · 错误\n\n青岚更推荐 11.Nd2，而你走了 11.c4?。按复核后的评估，你的局面从 -2.35 变成 -4.03，这一步损失约 168 cp（约 1.68 个兵）。\n\n对手的最佳回应是 11...d4。\n\n- **引擎首选**: `11.Nd2`\n- **对手最佳回应**: 11...d4\n- **引擎首选线**: `Nd2 Bg7 Re1 e5 b3 Nxd3 cxd3 O-O Bb2 f6 a4 Re8`\n- **标签**: 中局\n\n\n### 第 15 回合 · 白方 15.Bd2?! · 不精确\n\n青岚更推荐 15.Ba3，而你走了 15.Bd2?!。按复核后的评估，你的局面从 -4.34 变成 -5.75，这一步损失约 141 cp（约 1.41 个兵）。\n\n对手的最佳回应是 15...Qd6。\n\n- **引擎首选**: `15.Ba3`\n- **对手最佳回应**: 15...Qd6\n- **引擎首选线**: `Ba3 Qa5 Qe4 O-O Bxe7 Bf5 Qe1 Qxe1 Rxe1 Rfb8 Nd2 d3`\n- **标签**: 中局\n\n\n### 第 30 回合 · 白方 30.g4?? · 严重失误\n\n青岚更推荐 30.Rxc4，而你走了 30.g4??。你的评估从 -11.80 直接掉进对手的强制将杀（M6）。当时你已经明显劣势；这一步之后，杀棋已经不可避免。\n\n对手的最佳回应是 30...Bf3+（将军）。\n\n- **引擎首选**: `30.Rxc4`\n- **对手最佳回应**: 30...Bf3+（将军）\n- **对手杀棋线**: `Bf3+ Kd2 Re2+ Kd1 Rc2+ Ke1 d2+ Kf1 Rxc1+ Rxc1 dxc1=Q#`\n- **标签**: 残局 · 被强制将杀\n\n## 做得不错的地方\n\n你有 15 步命中了青岚首选（共 35 步，占 43%）。其中 1.e4、5.Nf3、10.O-O 是在局面尚未明显崩盘时走出的首选。\n\n## 练习建议\n\n- 开局阶段先处理中心兵和出子，别在还没易位时让对手的战术落地；可以重下本局的 6.Bb5?!、7.Ne5?!。\n- 每走一步前，先扫一眼对手的将军、吃子和弃子，尤其是王周围已经打开的线路。\n- 残局节点可以配合 Syzygy 残局库核对理论结果，再回来看引擎推荐。\n- 把上面列出的关键局面重新摆出来，先不看引擎自己走一遍，再对照引擎首选线和评估变化。\n\n---\n\n分析配置：Qinglan 2.1（NNUE: nn-62ef826d1a6d.nnue），完全本地运行；筛查固定深度 14、MultiPV 2；关键节点复核固定深度 18；4 线程、Hash 256 MB；残局库：完整 3-4-5。多线程固定深度下可能会有极小波动。评分均以你的视角显示：正数对你有利，负数对你不利。失误分档：不精确 60–149 cp、错误 150–299 cp、严重失误 ≥300 cp；强制将杀单独标记。本报告完全离线生成，只使用本地模板，没有联网或调用外部语言模型。\n",
+    "en": "# Qinglan Coach Review\n\n*QINGLAN COACH · OFFLINE ANALYSIS*\n\nYou played White and lost after 35 full moves: your king was checkmated.\n\nWe found 5 key moments: 1 blunder, 1 mistake and 3 inaccuracies. The turning point was 6.Bb5?! on move 6.\n\n## Game overview\n- **Result**: 0–1 · Your king was checkmated\n- **Your side**: White\n- **Length**: 35 full moves · 70 plies\n- **Matched engine's first choice**: 15 of 35 (43%)\n- **Key moments**: 5 (1 blunder, 1 mistake and 3 inaccuracies)\n- **Opening**: 1.e4 c5 2.d4 cxd4 3.Qxd4 Nc6 4.Qe3 Nf6\n\n## Key mistakes\n\nSelected by evaluation loss and listed in move order; key positions were re-checked with a longer search.\n\n### Move 6 · White 6.Bb5?! · Inaccuracy\n\nQinglan preferred 6.exd5, while you played 6.Bb5?!. After re-checking, your evaluation went from -0.12 to -1.47: a loss of about 135 cp (roughly 1.35 pawns).\n\nYour opponent's best reply is 6...Nxe4 (a capture).\n\n- **Engine's first choice**: `6.exd5`\n- **Opponent's best reply**: 6...Nxe4 (a capture)\n- **Engine's main line**: `exd5 Nxd5 Qb3 a6 c4 Na5 Qa4+ Bd7 Qd1 Nf6 Nc3 Rc8`\n- **Tags**: Opening\n\n\n### Move 7 · White 7.Ne5?! · Inaccuracy\n\nQinglan preferred 7.O-O, while you played 7.Ne5?!. After re-checking, your evaluation went from -1.28 to -2.45: a loss of about 117 cp (roughly 1.17 pawns).\n\nYour opponent's best reply is 7...Qd6.\n\n- **Engine's first choice**: `7.O-O`\n- **Opponent's best reply**: 7...Qd6\n- **Engine's main line**: `O-O e6 c4 Bc5 Qe2 O-O Nc3 Nxc3 bxc3 Bd7 Rd1 Ne7`\n- **Tags**: Opening\n\n\n### Move 11 · White 11.c4? · Mistake\n\nQinglan preferred 11.Nd2, while you played 11.c4?. After re-checking, your evaluation went from -2.35 to -4.03: a loss of about 168 cp (roughly 1.68 pawns).\n\nYour opponent's best reply is 11...d4.\n\n- **Engine's first choice**: `11.Nd2`\n- **Opponent's best reply**: 11...d4\n- **Engine's main line**: `Nd2 Bg7 Re1 e5 b3 Nxd3 cxd3 O-O Bb2 f6 a4 Re8`\n- **Tags**: Middlegame\n\n\n### Move 15 · White 15.Bd2?! · Inaccuracy\n\nQinglan preferred 15.Ba3, while you played 15.Bd2?!. After re-checking, your evaluation went from -4.34 to -5.75: a loss of about 141 cp (roughly 1.41 pawns).\n\nYour opponent's best reply is 15...Qd6.\n\n- **Engine's first choice**: `15.Ba3`\n- **Opponent's best reply**: 15...Qd6\n- **Engine's main line**: `Ba3 Qa5 Qe4 O-O Bxe7 Bf5 Qe1 Qxe1 Rxe1 Rfb8 Nd2 d3`\n- **Tags**: Middlegame\n\n\n### Move 30 · White 30.g4?? · Blunder\n\nQinglan preferred 30.Rxc4, while you played 30.g4??. Your evaluation fell from -11.80 into a forced mate for your opponent (M6). You were already clearly worse; after this move the mate was unavoidable.\n\nYour opponent's best reply is 30...Bf3+ (a check).\n\n- **Engine's first choice**: `30.Rxc4`\n- **Opponent's best reply**: 30...Bf3+ (a check)\n- **Forced-mate line**: `Bf3+ Kd2 Re2+ Kd1 Rc2+ Ke1 d2+ Kf1 Rxc1+ Rxc1 dxc1=Q#`\n- **Tags**: Endgame · Forced mate allowed\n\n## What went well\n\nYou matched Qinglan's first choice on 15 of your 35 moves (43%). Among them, 1.e4, 5.Nf3 and 10.O-O were first-choice moves while the position was still playable.\n\n## Practice plan\n\n- In the opening, sort out the centre and development before launching play; re-play 6.Bb5?! and 7.Ne5?! from this game.\n- Before every move, scan for your opponent's checks, captures and sacrifices, especially on open lines near your king.\n- At endgame positions, check the theoretical result with the Syzygy tablebases, then compare it with the engine's recommendation.\n- Set up the key positions above and try them yourself before checking the engine's first choice and evaluation.\n\n---\n\nAnalysis setup: Qinglan 2.1 (NNUE: nn-62ef826d1a6d.nnue), fully local; screening at fixed depth 14 (MultiPV 2); key positions re-checked at fixed depth 18; 4 threads, Hash 256 MB; tablebases: full 3-4-5. Multi-threaded fixed-depth analysis can still show tiny variations. All evaluations are from your point of view: positive is good for you, negative is bad. Bands: inaccuracy 60–149 cp, mistake 150–299 cp, blunder ≥300 cp; forced mates are flagged separately. This report was generated fully offline from local templates; nothing was sent over the network and no external language model was used.\n"
+  },
+  "offline": true
+}

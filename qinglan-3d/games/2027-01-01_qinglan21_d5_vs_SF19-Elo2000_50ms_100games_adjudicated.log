@@ -1,0 +1,341 @@
+Indexing opening suite...
+cutechess-cli.exe : Warning: 2 opening repetitions vs 1 games per encounter
+所在位置 行:1 字符: 769
++ ... StartNew(); & $cc -engine "name=Qinglan 2.1 d5" "cmd=$eng\qinglan_2.1 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Warning: 2 open...s per encounter:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Started game 1 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Started game 2 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Started game 4 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Started game 3 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 1 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 1 - 0 - 0  [1.000] 1
+Started game 5 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 2 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 2 - 0 - 0  [1.000] 2
+Started game 6 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 3 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 2 - 1 - 0  [0.667] 3
+Started game 7 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 4 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 2 - 2 - 0  [0.500] 4
+Started game 8 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 7 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 2 - 3 - 0  [0.400] 5
+Started game 9 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 8 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 2 - 4 - 0  [0.333] 6
+Started game 10 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 6 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1/2-1/2 {Draw by stalemate}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 2 - 4 - 1  [0.357] 7
+Started game 11 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 9 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 2 - 5 - 1  [0.313] 8
+Started game 12 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 5 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 3 - 5 - 1  [0.389] 9
+Started game 13 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 10 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 3 - 6 - 1  [0.350] 10
+Started game 14 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 13 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 3 - 7 - 1  [0.318] 11
+Started game 15 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 14 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 3 - 8 - 1  [0.292] 12
+Started game 16 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 12 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White mates}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 3 - 9 - 1  [0.269] 13
+Started game 17 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 11 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 4 - 9 - 1  [0.321] 14
+Started game 18 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 15 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 4 - 10 - 1  [0.300] 15
+Started game 19 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 19 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 4 - 11 - 1  [0.281] 16
+Started game 20 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 16 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 4 - 12 - 1  [0.265] 17
+Started game 21 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 20 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 4 - 13 - 1  [0.250] 18
+Started game 22 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 17 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 4 - 14 - 1  [0.237] 19
+Started game 23 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 18 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 5 - 14 - 1  [0.275] 20
+Started game 24 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 21 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 5 - 15 - 1  [0.262] 21
+Started game 25 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 22 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 6 - 15 - 1  [0.295] 22
+Started game 26 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 24 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White mates}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 6 - 16 - 1  [0.283] 23
+Started game 27 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 23 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 6 - 17 - 1  [0.271] 24
+Started game 28 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 26 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1/2-1/2 {Draw by 3-fold repetition}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 6 - 17 - 2  [0.280] 25
+Started game 29 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 29 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 7 - 17 - 2  [0.308] 26
+Started game 30 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 27 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 8 - 17 - 2  [0.333] 27
+Started game 31 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 28 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 9 - 17 - 2  [0.357] 28
+Started game 32 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 25 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1/2-1/2 {Draw by 3-fold repetition}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 9 - 17 - 3  [0.362] 29
+Started game 33 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 31 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 10 - 17 - 3  [0.383] 30
+Started game 34 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 30 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 10 - 18 - 3  [0.371] 31
+Started game 35 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 32 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1/2-1/2 {Draw by insufficient mating material}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 10 - 18 - 4  [0.375] 32
+Started game 36 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 34 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 11 - 18 - 4  [0.394] 33
+Started game 37 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 33 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black mates}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 11 - 19 - 4  [0.382] 34
+Started game 38 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 35 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 12 - 19 - 4  [0.400] 35
+Started game 39 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 37 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 13 - 19 - 4  [0.417] 36
+Started game 40 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 39 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 13 - 20 - 4  [0.405] 37
+Started game 41 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 38 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1/2-1/2 {Draw by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 13 - 20 - 5  [0.408] 38
+Started game 42 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 36 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White mates}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 13 - 21 - 5  [0.397] 39
+Started game 43 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 40 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black mates}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 14 - 21 - 5  [0.412] 40
+Started game 44 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 41 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 14 - 22 - 5  [0.402] 41
+Started game 45 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 42 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 15 - 22 - 5  [0.417] 42
+Started game 46 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 43 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 15 - 23 - 5  [0.407] 43
+Started game 47 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 45 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black mates}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 15 - 24 - 5  [0.398] 44
+Started game 48 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 44 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 15 - 25 - 5  [0.389] 45
+Started game 49 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 47 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 16 - 25 - 5  [0.402] 46
+Started game 50 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 49 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White mates}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 17 - 25 - 5  [0.415] 47
+Started game 51 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 48 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 17 - 26 - 5  [0.406] 48
+Started game 52 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 50 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 18 - 26 - 5  [0.418] 49
+Started game 53 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 46 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 19 - 26 - 5  [0.430] 50
+Started game 54 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 51 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 20 - 26 - 5  [0.441] 51
+Started game 55 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 53 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 20 - 27 - 5  [0.433] 52
+Started game 56 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 54 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 21 - 27 - 5  [0.443] 53
+Started game 57 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 56 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 21 - 28 - 5  [0.435] 54
+Started game 58 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 55 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 22 - 28 - 5  [0.445] 55
+Started game 59 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 57 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 22 - 29 - 5  [0.438] 56
+Started game 60 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 52 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 22 - 30 - 5  [0.430] 57
+Started game 61 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 59 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 23 - 30 - 5  [0.440] 58
+Started game 62 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 58 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 24 - 30 - 5  [0.449] 59
+Started game 63 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 61 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White mates}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 25 - 30 - 5  [0.458] 60
+Started game 64 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 62 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 26 - 30 - 5  [0.467] 61
+Started game 65 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 63 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 26 - 31 - 5  [0.460] 62
+Started game 66 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 65 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 27 - 31 - 5  [0.468] 63
+Started game 67 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 64 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 27 - 32 - 5  [0.461] 64
+Started game 68 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 67 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 27 - 33 - 5  [0.454] 65
+Started game 69 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 60 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 27 - 34 - 5  [0.447] 66
+Started game 70 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 68 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 28 - 34 - 5  [0.455] 67
+Started game 71 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 66 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1/2-1/2 {Draw by 3-fold repetition}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 28 - 34 - 6  [0.456] 68
+Started game 72 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 69 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 28 - 35 - 6  [0.449] 69
+Started game 73 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 70 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 29 - 35 - 6  [0.457] 70
+Started game 74 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 73 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 30 - 35 - 6  [0.465] 71
+Started game 75 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 71 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White mates}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 31 - 35 - 6  [0.472] 72
+Started game 76 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 72 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 31 - 36 - 6  [0.466] 73
+Started game 77 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 75 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 31 - 37 - 6  [0.459] 74
+Started game 78 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 74 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 32 - 37 - 6  [0.467] 75
+Started game 79 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 77 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1/2-1/2 {Draw by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 32 - 37 - 7  [0.467] 76
+Started game 80 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 79 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 32 - 38 - 7  [0.461] 77
+Started game 81 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 76 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1/2-1/2 {Draw by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 32 - 38 - 8  [0.462] 78
+Started game 82 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 81 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 32 - 39 - 8  [0.456] 79
+Started game 83 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 78 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 32 - 40 - 8  [0.450] 80
+Started game 84 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 80 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 32 - 41 - 8  [0.444] 81
+Started game 85 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 82 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 32 - 42 - 8  [0.439] 82
+Started game 86 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 83 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 33 - 42 - 8  [0.446] 83
+Started game 87 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 86 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 33 - 43 - 8  [0.440] 84
+Started game 88 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 84 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1/2-1/2 {Draw by 3-fold repetition}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 33 - 43 - 9  [0.441] 85
+Started game 89 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 87 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 33 - 44 - 9  [0.436] 86
+Started game 90 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 88 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 33 - 45 - 9  [0.431] 87
+Started game 91 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 90 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 34 - 45 - 9  [0.438] 88
+Started game 92 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 85 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 35 - 45 - 9  [0.444] 89
+Started game 93 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 89 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 36 - 45 - 9  [0.450] 90
+Started game 94 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 92 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White mates}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 36 - 46 - 9  [0.445] 91
+Started game 95 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 93 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 36 - 47 - 9  [0.440] 92
+Started game 96 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 91 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 36 - 48 - 9  [0.435] 93
+Started game 97 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 94 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 36 - 49 - 9  [0.431] 94
+Started game 98 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 96 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 1-0 {White wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 36 - 50 - 9  [0.426] 95
+Started game 99 of 100 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000)
+Finished game 97 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 36 - 51 - 9  [0.422] 96
+Started game 100 of 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5)
+Finished game 95 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 36 - 52 - 9  [0.418] 97
+Finished game 99 (Qinglan 2.1 d5 vs Stockfish 19 Elo2000): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 36 - 53 - 9  [0.413] 98
+Finished game 98 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black wins by adjudication}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 37 - 53 - 9  [0.419] 99
+Finished game 100 (Stockfish 19 Elo2000 vs Qinglan 2.1 d5): 0-1 {Black mates}
+Score of Qinglan 2.1 d5 vs Stockfish 19 Elo2000: 38 - 53 - 9  [0.425] 100
+...      Qinglan 2.1 d5 playing White: 20 - 28 - 2  [0.420] 50
+...      Qinglan 2.1 d5 playing Black: 18 - 25 - 7  [0.430] 50
+...      White vs Black: 45 - 46 - 9  [0.495] 100
+Elo difference: -52.5 +/- 66.4, LOS: 5.8 %, DrawRatio: 9.0 %
+SPRT: llr 0 (0.0%), lbound -inf, ubound inf
+
+Player: Qinglan 2.1 d5
+   "Draw by 3-fold repetition": 4
+   "Draw by adjudication": 3
+   "Draw by insufficient mating material": 1
+   "Draw by stalemate": 1
+   "Loss: Black mates": 2
+   "Loss: Black wins by adjudication": 26
+   "Loss: White mates": 4
+   "Loss: White wins by adjudication": 21
+   "Win: Black mates": 2
+   "Win: Black wins by adjudication": 16
+   "Win: White mates": 3
+   "Win: White wins by adjudication": 17
+Player: Stockfish 19 Elo2000
+   "Draw by 3-fold repetition": 4
+   "Draw by adjudication": 3
+   "Draw by insufficient mating material": 1
+   "Draw by stalemate": 1
+   "Loss: Black mates": 2
+   "Loss: Black wins by adjudication": 16
+   "Loss: White mates": 3
+   "Loss: White wins by adjudication": 17
+   "Win: Black mates": 2
+   "Win: Black wins by adjudication": 26
+   "Win: White mates": 4
+   "Win: White wins by adjudication": 21
+Finished match

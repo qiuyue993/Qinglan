@@ -1,0 +1,14 @@
+[Event "青岚棋局 · 3D 国际象棋"]
+[Site "本地对局 · 127.0.0.1:8140"]
+[Date "2027.01.01"]
+[Round "-"]
+[White "玩家"]
+[Black "青岚 2.1"]
+[Result "0-1"]
+[Termination "你的王被将死"]
+[EngineVersion "2.1"]
+[HumanColor "White"]
+[MoveTime "5s"]
+[GameLabel "青岚 2.1（满强度）"]
+
+1. e4 e5 2. h3 Nf6 3. f3 Nxe4 4. fxe4 Qh4+ 5. Ke2 Qxe4+ 6. Kf2 Bc5+ 7. Kg3 Qf4# 0-1

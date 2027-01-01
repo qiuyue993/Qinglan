@@ -1,0 +1,288 @@
+
+== Landing, setup, about and routing flow ==
+  PASS  first visit opens on the home landing page without a game
+  PASS  home page does not initialise WebGL before entering a game
+  PASS  only the landing view is visible on a first visit
+  PASS  header exposes home / play / history / about navigation
+  PASS  brand lockup shows the Chinese and English wordmark
+  PASS  landing page renders four feature cards and three how-it-works steps
+  PASS  hero carries the product headline
+  PASS  feature cards describe the local engine, 3D board, coach and privacy
+  PASS  hero shows the captured 3D workspace image
+  PASS  header CTA offers to start a game on the landing page
+  PASS  footer is visible on marketing pages
+  PASS  header history opens an empty local library on first visit
+  PASS  about navigation updates the hash route
+  PASS  about page documents the product, engine, licence and design language
+  PASS  about page lists four technical pillars and a start action
+  PASS  footer remains available on the about page
+  PASS  footer history button opens the library and closing returns to the about page
+  PASS  nav play opens the selection page when there is no game
+  PASS  opening the setup page still does not initialise WebGL
+  PASS  fresh setup page has no resume notice and a ready start button
+  PASS  setup defaults: White, Qinglan 2.1, full strength, 1000 ms, single thread
+  PASS  all move-time options are enabled for full strength
+  PASS  summary card reflects the default configuration
+  PASS  setup draft updates as options are chosen
+  PASS  active game configuration is untouched while choosing on the setup page
+  PASS  depth-limited strength disables every move-time option
+  PASS  summary card follows the draft (Black, Qinglan 2.0, depth 3, time N/A, single thread)
+  PASS  engine and difficulty notes update together
+  PASS  selected setup cards expose aria-pressed=true
+  PASS  browsing the setup page writes nothing to localStorage before a game starts
+  PASS  returning to full strength re-enables time options and keeps the 500 ms draft
+  PASS  summary reflects the 500 ms / 4-thread draft
+  PASS  changing the thread switch on setup does not change the current thread setting before starting
+  PASS  starting from setup opens the game workspace route
+  PASS  the game starts with the configuration chosen on the setup page
+  PASS  3D board is initialised and a fresh game begins on start
+  PASS  starting a game persists the chosen setup configuration
+  PASS  first engine work after setup uses the selected engine and 4 threads
+  PASS  game workspace hides the marketing footer and offers New Game in the header
+  PASS  a move and the Qinglan reply are recorded in the started game
+  PASS  setup opened from a game shows the resume notice and the active configuration
+  PASS  editing setup while a game is active keeps the draft separate from the active game
+  PASS  pending setup edits do not overwrite persisted active settings
+  PASS  landing actions switch to continue / new game once a game exists
+  PASS  header play link points at the active game once one exists
+  PASS  continuing from the landing page resumes the same game with its moves and active configuration
+  PASS  返回当前对局 resumes the game instead of starting a new one
+  PASS  language switch is visible in the header and defaults to Chinese
+  PASS  switching to English updates the document language without leaving the workspace
+  PASS  language choice is persisted
+  PASS  header navigation is translated
+  PASS  game chips, status and action bar follow the language switch
+  PASS  seat cards, move count and move-search meta are translated
+  PASS  engine name, header CTA and document title are English
+  PASS  home headline, hero image, CTAs and title switch to English
+  PASS  about page is fully translated
+  PASS  game summary and start button follow the English draft
+  PASS  engine and difficulty notes are translated on the setup page
+  PASS  English depth-limited draft shows Intermediate · Depth 3, N/A and disabled time options
+  PASS  switching back to Chinese restores the static pages and the live summary
+  PASS  language changes never touch the running game or its moves
+  PASS  game labels return to Chinese after switching back
+  PASS  no console errors or page errors (landing, setup and routing)
+  PASS  no external network requests (landing, setup and routing)
+  PASS  loading #/game directly starts a fresh default game
+  PASS  no console errors or page errors (deep link to game)
+  PASS  no external network requests (deep link to game)
+  PASS  saved English preference boots onto the home page in English with the pre-paint guard cleared
+  PASS  saved English boot renders the English hero, header CTA and title
+  PASS  saved English boot shows an English setup page
+  PASS  an English boot starts a normal default game with the 3D board and engine ready
+  PASS  English engine labels, seat cards, toolbar and status render in a fresh English session
+  PASS  no console errors or page errors (saved English preference)
+  PASS  no external network requests (saved English preference)
+
+== Main UI flow ==
+  PASS  WebGL2 renderer is active
+  PASS  32 pieces are on the board
+  PASS  scene has real rendered geometry
+  PASS  Qinglan engine bridge is connected
+  PASS  defaults: human white, single thread on
+  PASS  defaults: full strength, 1000 ms per move
+  PASS  initial evaluation comes from a real engine search and does not expose evaluation depth
+  PASS  no move-search info exists before Qinglan has made a move
+  PASS  scene is matte with no cast shadows or reflections
+  PASS  evaluation search does not populate depth / nodes / NPS
+  PASS  evaluation updates only the score and label, while move stats stay waiting
+  PASS  defaults: Qinglan 2.1 is the selected engine
+  PASS  Qinglan 2.1 labels, footer, full-strength option and note are shown
+  PASS  default evaluation requests target Qinglan 2.1
+  PASS  panel fits 1080p without scrolling
+  PASS  game workspace shows the board action bar and global navigation
+  PASS  clicking a piece selects it and shows legal targets
+  PASS  pawn has e3/e4 legal targets
+  PASS  human move and real Qinglan reply are recorded
+  PASS  FEN is valid after reply
+  PASS  evaluation refreshed after the moves without exposing evaluation depth
+  PASS  engine panel shows fresh data
+  PASS  depth / nodes / NPS are populated by the real Qinglan move search
+  PASS  move-search meta clearly reports the last Qinglan move search
+  PASS  move-search snapshot holds real move data only
+  PASS  move list contains the played moves
+  PASS  undo removes the human move and the engine reply
+  PASS  undo restores the starting position
+  PASS  board is clean after undo
+  PASS  undo is disabled with no human move left
+  PASS  move list cleared after undo
+  PASS  undo clears stale move-search depth / nodes / NPS
+  PASS  hinted move plus engine reply completed
+  PASS  hint clears after the move is made
+  PASS  real move-search data remains after the hinted move and reply
+  PASS  a new game from setup clears the previous move-search stats
+  PASS  starting with the thread switch off sets the game to 4 threads
+  PASS  single-thread choice is persisted when the game starts
+  PASS  hint selects the suggested source square
+  PASS  hint target is a legal destination
+  PASS  hint note names the engine recommendation in Chinese
+  PASS  hint search does not populate or overwrite depth / nodes / NPS
+  PASS  hint search uses 4 threads when the switch is off
+  PASS  hint close button clears the arrow and note
+  PASS  with the switch off, the move search uses the original 4 threads
+  PASS  evaluation search also uses 4 threads when the switch is off
+  PASS  move-search stats now show the 4-thread search
+  PASS  evaluation refresh did not add evaluation depth
+  PASS  panel meta reports the 4-thread move search
+  PASS  starting a single-thread game resets the move search stats and thread count
+  PASS  restored single-thread choice is persisted on start
+  PASS  with single-thread on, the move search uses 1 thread
+  PASS  hint search uses 1 thread when single-thread is restored
+  PASS  evaluation search returns to 1 thread
+  PASS  move-search stats return to single thread
+  PASS  panel meta reports the single-thread move search
+  PASS  orbit drag starts on empty canvas area
+  PASS  dragging empty space rotates the camera
+  PASS  mouse wheel zooms the camera
+  PASS  flip button switches to the opposite view
+  PASS  view label follows the camera side
+  PASS  camera returns to white perspective
+  PASS  flip settles at the canonical white camera
+  PASS  depth-limited level disables the time options on the setup page
+  PASS  depth-limited summary explains the depth mode
+  PASS  difficulty is not persisted until the game starts
+  PASS  the depth-limited game starts with depth 4
+  PASS  difficulty choice is persisted when the game starts
+  PASS  depth-limited search still respects single-thread
+  PASS  depth-limited Qinglan replies
+  PASS  real move-search stats update for the depth-limited game
+  PASS  depth-limited panel meta describes the move search
+  PASS  full strength re-enables time options and the summary shows 0.5 s
+  PASS  Black card is selected in setup
+  PASS  black-side opening uses standard settings and single thread
+  PASS  human color/time settings updated
+  PASS  engine opens as White when human picks Black
+  PASS  choosing Black flips camera to Black view
+  PASS  Black perspective labels update
+  PASS  seat labels swap colors
+  PASS  undo is disabled before the human has moved as Black
+  PASS  New Game preserves Black side and engine opens again
+  PASS  new game stays in Black view
+  PASS  new game as Black uses the saved 500ms/1-thread settings
+  PASS  starting a White game from setup with standard time resets the match
+  PASS  White perspective labels are restored
+  PASS  fresh White game clears move-search stats again
+  PASS  color preference is persisted
+  PASS  all requests in the default UI flow target Qinglan 2.1
+  PASS  no console errors or page errors (main UI flow)
+  PASS  no external network requests (main UI flow)
+
+== Castling (imported position) ==
+  -- coordinate-notation import --
+  PASS  coordinate-only notation (d2d4 ...) imports and loads in review
+  PASS  imported game records the active engine version
+  PASS  coordinate/PGN import loads six plies in review
+  PASS  review bar shows total plies
+  PASS  review first button jumps to move zero
+  PASS  review next button advances one ply
+  PASS  review last button returns to final ply
+  PASS  review slider seeks to a ply
+  PASS  leaving review restores the live imported position
+  PASS  undo becomes available after loading past moves
+  PASS  white king on e1 can castle kingside
+  PASS  castling is recorded as O-O
+  PASS  king moved to g1
+  PASS  final FEN shows king on g1 and rook on f1 after castling
+
+== En passant (imported position) ==
+  PASS  en-passant setup imported
+  PASS  en-passant capture d6 is offered as a capture target
+  PASS  en-passant capture is recorded
+  PASS  black pawn on d5 is removed and white pawn is on d6
+  PASS  en-passant capture flag/captured pawn recorded
+  PASS  Qinglan replies normally after en passant
+  PASS  captured-piece tray shows the taken black pawn
+
+== Promotion (imported position) ==
+  PASS  promotion setup has a white pawn on b7
+  PASS  promotion targets include promotion choices
+  PASS  promotion chooser opens on reaching the last rank
+  PASS  promotion chooser is localized
+  PASS  cancel keeps the pawn on b7 without making a move
+  PASS  underpromotion to knight is executed and recorded
+  PASS  final FEN keeps the promoted knight on a8 after the reply
+  PASS  promotion capture took the rook
+
+== Review, history modal, load/delete/clear ==
+  PASS  Review opens at the current final ply
+  PASS  hint is disabled while reviewing
+  PASS  clicking a move in review jumps to that ply
+  PASS  review exit returns to the live final position
+  PASS  history modal lists imported games
+  PASS  history entries show color and result metadata
+  PASS  history export builds a PGN for the stored imported game
+  PASS  export modal opens above the history list
+  PASS  closing export returns to the history list
+  PASS  deleting a history entry removes it
+  PASS  loading a history entry enters its review
+  PASS  loaded history entry becomes the live position after leaving review
+  PASS  clear-all empties the local history list
+  PASS  no console errors or page errors (rules, promotion, review and history)
+  PASS  no external network requests (rules, promotion, review and history)
+
+== Full game against Qinglan (hint-assisted human, depth-2 opponent) ==
+  PASS  set beginner depth-2 opponent for a complete game
+    ... 10 human moves, 20 plies, last=Bb7
+    ... 20 human moves, 40 plies, last=Rac8
+    ... 30 human moves, 60 plies, last=Rxc2
+    ... 40 human moves, 80 plies, last=f4
+    ... 50 human moves, 100 plies, last=Bd5
+    ... 60 human moves, 120 plies, last=Kf5
+  PASS  game finishes with a real result after 64 human moves (121.4s)
+  PASS  result has an outcome
+  PASS  result banner appears at game end
+  PASS  result banner shows the localized title
+  PASS  pieces were genuinely captured during the game
+  PASS  full game contains recorded moves
+  PASS  finished game is stored in local history
+  PASS  finished game records the Qinglan 2.1 engine in history
+    result: 将死 / 你赢了 / 青岚的王被将死 / 127 plies
+  PASS  result-banner export builds a complete PGN with engine, depth and result headers
+  PASS  exported PGN ends with the real final move and result
+  PASS  copy button places the full PGN on the clipboard
+  PASS  download uses a dated .pgn filename
+  PASS  downloaded .pgn matches the exported text
+  PASS  closing export leaves the result banner in place
+  PASS  result banner opens review at the end
+  PASS  review bar exports the same complete game PGN
+  PASS  Escape closes export without leaving review
+  PASS  leaving review restores the result banner
+  PASS  New Game from the banner resets the match
+  PASS  no console errors or page errors (full game)
+  PASS  no external network requests (full game)
+
+== Engine switch flow (Qinglan 2.1 default, Qinglan 2.0 and 1.7 retained) ==
+  PASS  engine flow starts on Qinglan 2.1
+  PASS  all three engine toggles are present in the setup page
+  PASS  Qinglan 2.1 is the highlighted engine on the setup page
+  PASS  choosing Qinglan 2.0 on setup keeps the active game on 2.1 until start
+  PASS  draft engine choice is not persisted before starting (storage keeps the active 2.1)
+  PASS  Qinglan 2.0 card is highlighted and its accessible state updates
+  PASS  setup summary and difficulty note follow the Qinglan 2.0 draft
+  PASS  starting with Qinglan 2.0 selected begins a fresh 2.0 game
+  PASS  Qinglan 2.0 labels replace the 2.1 labels
+  PASS  Qinglan 2.0 choice is persisted when the game starts
+  PASS  post-start evaluation uses Qinglan 2.0
+  PASS  starting with Qinglan 1.7 selected begins a fresh 1.7 game
+  PASS  Qinglan 1.7 labels replace the 2.1 labels
+  PASS  Qinglan 1.7 choice is persisted
+  PASS  Qinglan 1.7 toggle is highlighted and its accessible state updates
+  PASS  post-start evaluation uses Qinglan 1.7
+  PASS  Qinglan 1.7 move search and evaluation payloads target 1.7
+  PASS  Qinglan 1.7 plays a real reply and reports real move stats
+  PASS  Qinglan 1.7 move stats render in the panel
+  PASS  Qinglan 1.7 provides a real hint for a legal move
+  PASS  no console errors or page errors (Qinglan 1.7 play)
+  PASS  no external network requests (Qinglan 1.7 play)
+  PASS  choosing Qinglan 2.1 again restores its labels and starts a fresh game
+  PASS  switching back to Qinglan 2.1 is persisted on start
+  PASS  post-switch-back evaluation uses Qinglan 2.1
+  PASS  no console errors or page errors (engine switch flow)
+  PASS  no external network requests (engine switch flow)
+  PASS  saved engine preference boots directly into Qinglan 1.7
+  PASS  restored preference sends evaluation requests to Qinglan 1.7
+  PASS  no console errors or page errors (saved engine preference)
+  PASS  no external network requests (saved engine preference)
+
+E2E checks passed: 262; failed: 0

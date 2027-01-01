@@ -1,0 +1,20 @@
+{
+  "name": "qinglan-3d",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Qinglan Chess — a local-first 3D chess workspace with Qinglan 2.1, 2.0 and 1.7 engines and an offline bilingual coach",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/e2e.mjs",
+    "test:coach": "node tests/coach-e2e.mjs",
+    "tour": "node tests/capture-tour.mjs"
+  },
+  "dependencies": {
+    "chess.js": "1.4.0",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

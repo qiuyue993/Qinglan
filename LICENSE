@@ -20,6 +20,13 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+Scope note: The MIT License above applies to the Qinglan engine source,
+tests, data, documentation and release packages in this repository. The web
+application under qinglan-3d/ (including its offline coach) is licensed under
+the GNU General Public License v3.0 or later; see qinglan-3d/LICENSE.
+Third-party components remain under their respective licenses (see
+THIRD_PARTY_NOTICES.md and qinglan-3d/THIRD_PARTY_NOTICES.md).
+
 --------------------------------------------------------------------------------
 Third-party components embedded in or distributed with Qinglan:
 

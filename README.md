@@ -6,6 +6,22 @@ Qinglan 的棋盘表示、着法生成、UCI、置换表、NNUE 加载/推理和
 
 > UCI 名称：`Qinglan 2.1`　｜　协议：UCI　｜　规则：标准国际象棋（不支持 Chess960）　｜　验证平台：Windows x64（CMake + MSVC）
 
+## 3D 网页工作台（`qinglan-3d/`）
+
+本仓库同时包含「青岚棋局」3D 国际象棋网站（**首页 → 开始对弈 → 3D 对弈工作台**，中英双语、离线教练复盘、历史与 PGN 导入导出）。站点默认使用内置的青岚 2.1 / 2.0 / 1.7 与 NNUE 网络，全部在本机运行，不联网。
+
+快速开始（Windows）：双击 `qinglan-3d/start-qinglan-3d.bat`；或：
+
+```powershell
+cd qinglan-3d
+node server.mjs
+# 打开 http://127.0.0.1:8140/
+```
+
+需要 Node.js 18+、Python 3；离线教练还需要 `pip install python-chess`（GPL-3.0+）。站点目录已包含三版引擎二进制、NNUE 网络与前端依赖，clone 后无需 `npm install` 即可运行（前端库已内嵌在 `public/vendor/`）。完整说明、许可与验收记录见 [qinglan-3d/README.md](qinglan-3d/README.md)，后续路线见 [qinglan-3d/ROADMAP.md](qinglan-3d/ROADMAP.md)。
+
+**许可**：`qinglan-3d/` 目录（含离线教练）整体按 **GPL-3.0-or-later** 分发，见 [qinglan-3d/LICENSE](qinglan-3d/LICENSE)；仓库根目录的引擎源码、测试数据与发布包仍按 MIT 许可分发，详见 [LICENSE](LICENSE) 与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+
 ## 2.1 更新摘要
 
 - 在 2.0 的基础上补齐：静态评估型 TT 存储（eval-only）、LMR 反向着法 SEE 项、精确 discovered-check 延伸、延迟 quiet 打分（SF13 的 `QUIET_INIT` 行为）。
@@ -109,6 +125,7 @@ syzygy/             随包 35 组 Syzygy 表（3–4 子 + 部分 5 子）
 tests/              core_test、gives_check_test、UCI 冒烟、WAC、对局 PGN/日志
 tools/              duel.py / tactics.py / bench_ab.py / download_syzygy.py 等
 docs/               历史 README、CCRL 提交说明、发布说明
+qinglan-3d/         3D 网页工作台（GPL-3.0-or-later；含三版引擎、NNUE、离线教练与验收截图）
 SEARCH_COMPLETE_TEST.md  2.1 搜索改动、固定深度/计时/WAC、公平赛与已知限制
 SEARCH_REWRITE_TEST.md   2.0 搜索重写设计与原始对局记录
 BENCHMARKS.md       历史基准、测试与对局记录
@@ -116,7 +133,7 @@ BENCHMARKS.md       历史基准、测试与对局记录
 
 ## 来源、许可与限制
 
-- **许可证**：引擎源码为 [MIT License](LICENSE)。第三方组件见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+- **许可证**：引擎源码、测试数据与发布包为 [MIT License](LICENSE)；`qinglan-3d/` 3D 网页工作台（含离线教练）整体为 **GPL-3.0-or-later**，见 [qinglan-3d/LICENSE](qinglan-3d/LICENSE)。第三方组件见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) 与 [qinglan-3d/THIRD_PARTY_NOTICES.md](qinglan-3d/THIRD_PARTY_NOTICES.md)。
 - **Stockfish 13**：搜索设计参考 Stockfish 13；**本仓库不包含 Stockfish 源码**。默认网络 `nn-62ef826d1a6d.nnue` 来自 [official-stockfish/networks](https://github.com/official-stockfish/networks)，为 CC0 许可；它不是青岚自训的网络。
 - **Fathom**（Syzygy 探测）：MIT，见 `third_party/fathom/LICENSE`。
 - **PeSTO** 评估表：CC BY-SA 3.0（见 `THIRD_PARTY_NOTICES.md`）。经典评估仍保留作回退；2.1 默认使用 NNUE。
